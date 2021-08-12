@@ -1,6 +1,6 @@
-### Setup
+#### Setup
 * Installation
 
-### Features
+#### Features
 
-### Help/About
+#### Help/About
