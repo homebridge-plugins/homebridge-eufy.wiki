@@ -1,6 +1,5 @@
-It is recommended (and easier) to use the Homebridge UI plugin settings screen to configure the plugin. It is mandatory if OTP has been enabled on your Eufy Account
 
-***
+## If OTP has been enabled on your Eufy Account, it is mandatory to use the Homebridge UI plugin settings screen to configure the plugin. Otherwize, it is recommended (and easier).
 
 
 ## Required Settings
