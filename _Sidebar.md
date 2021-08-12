@@ -1,6 +1,13 @@
 #### Setup
-* Installation
+* [Installation](../Installation)
+* [Configuration](../Configuration)
+* [Beta Version](../Beta-Version)
+* [Node Version](../Node-Version)
+* [Uninstallation](../Uninstallation)
 
 #### Features
+* [Supported Devices](../Supported-Devices)
 
-#### Help/About
+#### Help
+* [Support Request](../../issues/new/choose)
+* [Changelog](../../blob/master/CHANGELOG.md)
