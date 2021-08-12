@@ -7,6 +7,7 @@ If you have already uninstalled the plugin and found remaining accessories in yo
 1. **Set the `disablePlugin` option to `true`. This setting can be found in the:**
 
 **Homebridge UI**
+![Advanced Settings](./img/advanced-settings.png)
 
 or by editing your configuration file directly.
 
@@ -19,3 +20,4 @@ Once the system has restarted, you should find that the accessories no longer ap
 Use the 'Uninstall' option in the Homebridge UI to remove the plugin. This setting can be found in the:**
 
 **Homebridge UI**
+![Advanced Settings](./img/advanced-settings.png)
