@@ -1,1 +1,31 @@
-Under construction
+It is recommended (and easier) to use the Homebridge UI plugin settings screen to configure the plugin. It is mandatory if OTP has been enabled on your Eufy Account
+
+***
+
+
+## Required Settings
+Add the following to your configuration file in the appropriate place. The following are the basic required fields.
+```json
+{
+  "platform": "EufySecurity",
+  "username": "************",
+  "password": "************",
+}
+```
+* ⚠️ The `"platform": "EufySecurity"` line **must not** be changed
+* both `username` and `password` are required 
+
+We recommend to use [Family/Guest Account](https://support.eufylife.com/s/article/Share-Your-eufySecurity-Devices-With-Your-Family) dedicated to the plugin instead of your current credential you use on Eufy Security App.
+
+## Optional Settings
+| Entry                  | Type   | Default | Explanation                                                                                                                     |
+|------------------------|--------|---------|---------------------------------------------------------------------------------------------------------------------------------|
+| enableCamera           | bool   | false   | Camera seen as Motion Sensor by default, enable this setting to transform as Camera                                             |
+| pollingIntervalMinutes | number | 5       | Polling Interval (in minutes)                                                                                                   |
+| enableDetailedLogging  | number | 0       | Becarefull Debug and Insane may contain credential and personnal information which could be use to login into your Eufy Account |
+| ignoreStations         | array  | []      | Ignoring stations listed here and Devices attached to that station                                                              |
+| ignoreDevices          | array  | []      | Ignoring devices listed here                                                                                                    |
+| hkHome                 | number | 1       | Change how Home mode in the HomeKit security system is mapped to the modes in the Eufy App                                      |
+| hkAway                 | number | 0       | Change how Away mode in the HomeKit security system is mapped to the modes in the Eufy App                                      |
+| hkNight                | number | 3       | Change how Night mode in the HomeKit security system is mapped to the modes in the Eufy App                                     |
+| hkOff                  | number | 63      | Change how Off mode in the HomeKit security system is mapped to the modes in the Eufy App                                       |
