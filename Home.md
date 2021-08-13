@@ -41,6 +41,20 @@ Homebridge plugin to control certain Eufy Security devices
 - [Support Request](https://github.com/samemory/homebridge-eufy-security/issues/new/choose)
 - [Changelog](https://github.com/samemory/homebridge-eufy-security/blob/master/CHANGELOG.md)
 
+### Supporting
+
+If you appreciate this plugin and want to support me, you can do it here:
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/S6S24XCVJ)
+
+Also consider supporting the other contributors:
+
+-   **[schliemann](https://github.com/schliemann)**
+-   **[lenoxys](https://github.com/lenoxys)**
+
+
+Big thanks to **[bropat](https://github.com/bropat)** who made this possible. Please consider buying a coffee for him over here: https://ko-fi.com/bropat
+
 ### Disclaimer
 
 - We are in no way affiliated with Eufy Security and this plugin is a personal project that we maintain in our free time.
