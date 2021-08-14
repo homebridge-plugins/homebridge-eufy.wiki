@@ -8,7 +8,8 @@ The current beta versions of the plugin is:
 
 
 ### Homebridge (UI)
-Go to Plugin menu, then on the homebridge-eufy-security widget, click on 🔧
+Go to Plugin menu, then on the `homebridge-eufy-security` widget, click on 🔧.
+
 You can use the 'Install Previous Version' feature to install a beta version.
 
 ![Advanced Settings](./img/advanced-settings.png)
