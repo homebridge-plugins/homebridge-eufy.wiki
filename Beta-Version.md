@@ -12,6 +12,11 @@ You can use the 'Install Previous Version' feature to install a beta version.
 ![Advanced Settings](./img/advanced-settings.png)
 
 This icon can be used to select a version of the plugin to install. The latest beta version is usually at the top of the list.
+
+
+![Version Settings](./img/versiontoinstall.png)
+
+
 ### Homebridge (Docker)
 
 If Homebridge is installed using Docker use the following commands.
