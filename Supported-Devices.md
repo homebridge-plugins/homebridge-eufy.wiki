@@ -8,7 +8,11 @@
 | Keypad        | Battery low level               | Shows as Switch                       |
 
 
-Known working devices :
+***
+
+
+
+Known working devices (following the supported devices from [bropat/eufy-security-client](https://github.com/bropat/eufy-security-client/#known-working-devices)):
 * HomeBase (T8001)
 * HomeBase E (T8002)
 * HomeBase 2 (T8010)
