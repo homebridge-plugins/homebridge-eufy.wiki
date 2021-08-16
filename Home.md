@@ -1,5 +1,5 @@
 <p align="center">
-   <a href="https://github.com/samemory/homebridge-eufy-security"><img src="./img/homebridge-eufy-security.png" width="456px"></a>
+   <a href="https://github.com/samemory/homebridge-eufy-security"><img src="https://raw.githubusercontent.com/wiki/samemory/homebridge-eufy-security/img/homebridge-eufy-security.png" width="456px"></a>
 </p>
 <span align="center">
 
@@ -27,15 +27,15 @@ Homebridge plugin to control certain Eufy Security devices
 
 ### Setup
 
-- [Installation](./Installation)
-- [Configuration](.Configuration)
-- [Beta Version](./Beta-Version)
-- [Node Version](./Node-Version)
-- [Uninstallation](.Uninstallation)
+- [Installation](https://github.com/samemory/homebridge-eufy-security/wiki/Installation)
+- [Configuration](https://github.com/samemory/homebridge-eufy-security/wiki/Configuration)
+- [Beta Version](https://github.com/samemory/homebridge-eufy-security/wiki/Beta-Version)
+- [Node Version](https://github.com/samemory/homebridge-eufy-security/wiki/Node-Version)
+- [Uninstallation](https://github.com/samemory/homebridge-eufy-security/wiki/Uninstallation)
 
 ### Features
 
-- [Supported Devices](./Supported-Devices)
+- [Supported Devices](https://github.com/samemory/homebridge-eufy-security/wiki/Supported-Devices)
 
 ### Help
 
