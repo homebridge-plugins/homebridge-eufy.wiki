@@ -4,6 +4,11 @@ Please have a try before opening an issue to us.
 
 ***
 
+### LiveStream
+
+Sometimes it can help by running this command
+`sudo npm i ffmpeg-for-homebridge -g`
+
 ### Wired Doorbell
 
 [from @dsjackson](https://github.com/samemory/homebridge-eufy-security/discussions/32#discussioncomment-1203911)
