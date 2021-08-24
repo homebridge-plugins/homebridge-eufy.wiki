@@ -10,5 +10,6 @@
 
 #### Help
 * [Common Issues](./Common-Issues)
+* [Basic Troubleshooting](./Basic-Troubleshooting)
 * [Support Request](../issues/new/choose)
 * [Changelog](../blob/master/CHANGELOG.md)
