@@ -4,6 +4,27 @@ Please have a try before opening an issue to us.
 
 ***
 
+### HOOBS
+
+We don't support HOOBS atm, but some people manage to make it work on the 4.0.100. HOOBS UI doesn't support the new Wizard Onboarding process, you can't use Eufy Security Account with 2FA enabled.
+
+```
+{
+    "platforms": [
+        {
+            "platform": "EufySecurity",
+            "username": "******@*******.****",
+            "password": "*******************",
+            "enableDetailedLogging": 0,
+            "enableCamera": false,
+            "pollingIntervalMinutes": 5,
+            "ignoreStations": "[]",
+            "ignoreDevices": "[]"
+        }
+    ]
+}
+```
+
 ### LiveStream
 
 Sometimes it can help by running this command
