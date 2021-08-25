@@ -21,12 +21,32 @@ We recommend to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Ver
 ## Optional Settings
 | Entry                  | Type   | Default | Explanation                                                                                                                     |
 |------------------------|--------|---------|---------------------------------------------------------------------------------------------------------------------------------|
-| enableCamera           | bool   | false   | Camera seen as Motion Sensor by default, enable this setting to transform as Camera                                             |
-| pollingIntervalMinutes | number | 5       | Polling Interval (in minutes)                                                                                                   |
-| enableDetailedLogging  | number | 0       | Becarefull Debug and Insane may contain credential and personnal information which could be use to login into your Eufy Account `(0:Normal/1:Debug/2:Insane)` |
-| ignoreStations         | array  | []      | Ignoring stations listed here and Devices attached to that station                                                              |
-| ignoreDevices          | array  | []      | Ignoring devices listed here                                                                                                    |
-| hkHome                 | number | 1       | Change how Home mode in the HomeKit security system is mapped to the modes in the Eufy App                                      |
-| hkAway                 | number | 0       | Change how Away mode in the HomeKit security system is mapped to the modes in the Eufy App                                      |
-| hkNight                | number | 3       | Change how Night mode in the HomeKit security system is mapped to the modes in the Eufy App                                     |
-| hkOff                  | number | 63      | Change how Off mode in the HomeKit security system is mapped to the modes in the Eufy App                                       |
+| `enableCamera`           | bool   | `false`   | Camera seen as Motion Sensor by default, enable this setting to transform as Camera                                             |
+| `pollingIntervalMinutes` | number | `5`       | Polling Interval (in minutes)                                                                                                   |
+| `enableDetailedLogging`  | number | `0`       | Becarefull Debug and Insane may contain credential and personnal information which could be use to login into your Eufy Account `(0:Normal/1:Debug/2:Insane)` |
+| `ignoreStations`         | array  | `[]`      | Ignoring stations listed here and Devices attached to that station                                                              |
+| `ignoreDevices`          | array  | `[]`      | Ignoring devices listed here                                                                                                    |
+| `hkHome`                 | number | `1`       | Change how Home mode in the HomeKit security system is mapped to the modes in the Eufy App                                      |
+| `hkAway`                 | number | `0`       | Change how Away mode in the HomeKit security system is mapped to the modes in the Eufy App                                      |
+| `hkNight`                | number | `3`       | Change how Night mode in the HomeKit security system is mapped to the modes in the Eufy App                                     |
+| `hkOff`                  | number | `63`      | Change how Off mode in the HomeKit security system is mapped to the modes in the Eufy App                                       |
+
+
+Here is Config JSON example
+
+```json
+{
+    "platform": "EufySecurity",
+    "username": "xxxxxxxxxxxxxxx",
+    "password": "xxxxxxxxxxxxxxx",
+    "enableCamera": true,
+    "pollingIntervalMinutes": 30,
+    "hkHome": 1,
+    "hkAway": 0,
+    "hkNight": 3,
+    "hkOff": 63,
+    "enableDetailedLogging": 0,
+    "ignoreStations": [],
+    "ignoreDevices": []
+}
+```
