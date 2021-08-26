@@ -27,7 +27,7 @@ We don't support HOOBS atm, but some people manage to make it work on the 4.0.10
 
 ### SnapShot image is old
 
-We're working mainly with battery camera. We think Eufy Security took the choice to avoid too much polling the camera to preserve their battery. That could explain you don't have the latest snapshot and is not refreshed every 10 sec. 
+We're working mainly with battery camera. We think Eufy Security took the choice to avoid too much polling the camera to preserve their battery. That could explain you don't have the latest snapshot and or refreshed one every 10 sec. 
 
 ### LiveStream
 
