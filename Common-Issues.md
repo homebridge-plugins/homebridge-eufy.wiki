@@ -25,7 +25,15 @@ We don't support HOOBS atm, but some people manage to make it work on the 4.0.10
 }
 ```
 
+### SnapShot image is old
+
+We're working mainly with battery camera. We think Eufy Security took the choice to avoid too much polling the camera to preserve their battery. That could explain you don't have the latest snapshot and is not refreshed every 10 sec. 
+
 ### LiveStream
+
+We're sorry to hear that you've livestream issue. Unfortunately, we don't any long-term solution to provide ATM. Livestream is highly depending of Eufy Security Cloud and your ISP.
+
+Please retry multiple times, before opening an issue. You should at least having the spinner disappear and see the Eufy Security blank screen appear and after 10-30 sec the livestream as well. If after 20 times, it doesn't please open an issue.
 
 Sometimes it can help by running this command
 `sudo npm i ffmpeg-for-homebridge -g`
