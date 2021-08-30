@@ -31,7 +31,7 @@ We're working mainly with battery camera. We think Eufy Security took the choice
 
 ### LiveStream
 
-We're sorry to hear that you've livestream issue. Unfortunately, we don't any long-term solution to provide ATM. Livestream is highly depending of Eufy Security Cloud and your ISP.
+We're sorry to hear that you've livestream issue. Unfortunately, we don't have any long-term solution to provide ATM. Livestream is highly depending of Eufy Security Cloud and your ISP.
 
 Please retry multiple times, before opening an issue. You should at least having the spinner disappear and see the Eufy Security blank screen appear and after 10-30 sec the livestream as well. If after 20 times, it doesn't please open an issue.
 
