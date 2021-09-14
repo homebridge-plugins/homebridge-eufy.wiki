@@ -4,6 +4,12 @@ Please have a try before opening an issue to us.
 
 ***
 
+### Motion detection issues
+
+Most of the time motion detection is not triggered because the security mode `home/away/night/custom` is configured incorrectly. You will need to enable `push notification` likes below : 
+
+![Security Mode settings](https://user-images.githubusercontent.com/3996456/133282369-9f158b52-3f11-4475-85bf-a0ef3d7ee688.jpeg)
+
 ### HOOBS
 
 We don't support HOOBS atm, but some people manage to make it work on the 4.0.100. HOOBS UI doesn't support the new Wizard Onboarding process, you can't use Eufy Security Account with 2FA enabled.
