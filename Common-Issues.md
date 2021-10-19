@@ -4,6 +4,10 @@ Please have a try before opening an issue to us.
 
 ***
 
+### Latest version
+
+Make sure to update to the latest version of the homebridge and the plugin
+
 ### Configuration issues
 
 Sometimes after upgrading or installing the plugin after a previous version make the plugin unstable. You can reset the configuration by clicking on the "delete" icon when editing the setting of the plugin
