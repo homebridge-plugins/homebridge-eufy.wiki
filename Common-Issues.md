@@ -14,6 +14,15 @@ Sometimes after upgrading or installing the plugin after a previous version make
 
 ![screenshot-192 168 86 159_8581-2021 10 18-12_33_40](https://user-images.githubusercontent.com/3996456/137715034-a85c79be-4aa6-43fa-968a-8414261eb502.png)
 
+### No station with serial number
+If you get this kind of issue:
+
+```
+This plugin threw an error from the characteristic 'On': Unhandled error thrown inside write handler for characteristic: No station with serial number: TXXXXXXXXXX!. See https://git.io/JtMGR for more info.
+````
+
+It's because you're using a guest account with guest right. This will be fixed by giving admin rights through the Eufy App.
+
 ### Motion detection issues
 
 Most of the time motion detection is not triggered because the security mode `home/away/night/custom` is configured incorrectly. You will need to enable `push notification` likes below : 
