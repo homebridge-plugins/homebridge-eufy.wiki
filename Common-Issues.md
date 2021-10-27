@@ -8,7 +8,7 @@ Please have a try before opening an issue to us.
 
 Make sure to update to the latest version of the homebridge and the plugin
 
-### 
+### Reinstall ?
 
 Uninstall the plugin and reinstall : 
 
