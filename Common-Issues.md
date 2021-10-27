@@ -8,6 +8,16 @@ Please have a try before opening an issue to us.
 
 Make sure to update to the latest version of the homebridge and the plugin
 
+### 
+
+Uninstall the plugin and reinstall : 
+
+```sudo npm uninstall homebridge-eufy-security -g```
+
+then :
+
+```sudo npm install homebridge-eufy-security -g```
+
 ### Configuration issues
 
 Sometimes after upgrading or installing the plugin after a previous version make the plugin unstable. You can reset the configuration by clicking on the "delete" icon when editing the setting of the plugin
