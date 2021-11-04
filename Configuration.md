@@ -14,7 +14,7 @@ Add the following to your configuration file in the appropriate place. The follo
 * ⚠️ The `"platform": "EufySecurity"` line **must not** be changed
 * both `username` and `password` are required 
 
-We recommend to [use Family/Guest Account](https://support.eufylife.com/s/article/Share-Your-eufySecurity-Devices-With-Your-Family) dedicated for the plugin instead of your current credential you're using for Eufy Security App.
+We recommend to [use Family/Guest Account](https://support.eufylife.com/s/article/Share-Your-eufySecurity-Devices-With-Your-Family) dedicated for the plugin instead of your current credential you're using for Eufy Security App. **You must set admin right and not guest rights.**
 
 We recommend to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Verification-for-eufySecurity-App).
 
