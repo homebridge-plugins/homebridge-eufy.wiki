@@ -25,10 +25,8 @@ We recommend to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Ver
 | `pollingIntervalMinutes` | number | `5`       | Polling Interval (in minutes)                                                                                                   |
 | `CameraMaxLivestreamDuration` | number | `30`       | Camera Max Livestream Duration (in seconds)                                                                                                   |
 | `enableDetailedLogging`  | number | `0`       | Becarefull Debug and Insane may contain credential and personnal information which could be use to login into your Eufy Account `(0:Normal/1:Debug/2:Insane)` |
-| `ignoreStations`         | array  | `[]`      | Serial numbers of stations to ignore listed here and Devices attached to that station (separated by a
-                            comma)                                                             |
-| `ignoreDevices`          | array  | `[]`      | Serial numbers of devices to ignore listed here (separated by a
-                            comma)                                                                                                  |
+| `ignoreStations`         | array  | `[]`      | Serial numbers of stations to ignore listed here and Devices attached to that station (separated by a comma)                                                             |
+| `ignoreDevices`          | array  | `[]`      | Serial numbers of devices to ignore listed here (separated by a comma)                                                                                                |
 | `hkHome`                 | number | `1`       | Change how Home mode in the HomeKit security system is mapped to the modes in the Eufy App                                      |
 | `hkAway`                 | number | `0`       | Change how Away mode in the HomeKit security system is mapped to the modes in the Eufy App                                      |
 | `hkNight`                | number | `3`       | Change how Night mode in the HomeKit security system is mapped to the modes in the Eufy App                                     |
