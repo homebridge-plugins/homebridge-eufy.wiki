@@ -16,7 +16,7 @@ Plugin cache persistent data used to work with temporary token related to your a
 
 ![Advanced Settings](./img/reset.png)
 
-### Sharing your Eufy Security Devices
+## Sharing your Eufy Security Devices
 
 Becareful to whom you provide shared access to your camera. We know it's can be really sensitive matter for you and us (we do have camera aswell). Sometimes, even with all the effort we're doing, we'll ask you if you would like to share access with us. In addition to that request we'll ask you to chat with us on [discord](https://discord.gg/hZqqTfjzet) so before doing any test, we'll make you aware. 
 
