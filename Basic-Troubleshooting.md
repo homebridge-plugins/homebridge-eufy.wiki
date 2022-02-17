@@ -10,6 +10,12 @@ Before publishing the log output please have a look, it might disclose some URL 
 
 After debuging and the team was able to resolve your issue (or not 👎 ), we recommend to modify your password. If it not the case, we encourage to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Verification-for-eufySecurity-App).
 
+## Reset / Clear
+
+Plugin cache persistent data used to work with temporary token related to your account. Sometimes it might help to clean this file. We developped a wizard to clean/reset everything related to this plugin. Under Plugins > Homebridge Eufy Security > Settings > Advanced Settings. At the bottom, you will find a Reset button. Click on it. You will get a new screen asking you to confirm. Click on red button Reset Everything.
+
+![Advanced Settings](./img/reset.png)
+
 ### Sharing your Eufy Security Devices
 
 Becareful to whom you provide shared access to your camera. We know it's can be really sensitive matter for you and us (we do have camera aswell). Sometimes, even with all the effort we're doing, we'll ask you if you would like to share access with us. In addition to that request we'll ask you to chat with us on [discord](https://discord.gg/hZqqTfjzet) so before doing any test, we'll make you aware. 
