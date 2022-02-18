@@ -11,4 +11,4 @@
 ***
 
 
-Known working devices (following the supported devices from [bropat/eufy-security-client](https://bropat.github.io/eufy-security-client/#/supported_devices)):
+**Known working devices (following the supported devices from [bropat/eufy-security-client](https://bropat.github.io/eufy-security-client/#/supported_devices)):**
