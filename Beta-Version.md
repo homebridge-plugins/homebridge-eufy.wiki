@@ -40,6 +40,10 @@ To install the beta, run the following command in your Homebridge terminal.
 
     sudo npm install homebridge-eufy-security@beta -g
 
+or if you wish specific version of a beta
+
+    sudo npm install homebridge-eufy-security@1.1.1-beta.39 -g
+
 To revert back to the stable version, run the following command in your Homebridge terminal.
 
     sudo npm install homebridge-eufy-security@latest -g
