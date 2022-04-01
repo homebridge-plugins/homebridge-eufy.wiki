@@ -14,7 +14,7 @@ Please follow this guide to create a dedicated admin account for Homebridge Eufy
     * **Share Home**: Side Menu> Share Management > Share Home> Invite > his/her Email address. 
     * **Share Device**: Side Menu> Share Management > Share Device> Invite>Admin/Guest > Associated device > his/her Email address.
  
-3. Make sur to give admin rights and not guess rights
+3. Make sur to give admin rights and not guest rights
 
 4. After you send the invitation, the account is ready to use (the plugin is configured to automatically accept invitation request).
  
