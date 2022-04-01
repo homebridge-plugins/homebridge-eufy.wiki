@@ -20,8 +20,8 @@ Homebridge plugin to control certain Eufy Security devices
 ### Plugin Information
 
 - This plugin allows you to view and control your Eufy Security devices within HomeKit. The plugin:
-  - requires your Eufy Security credentials (we recommend to use [Family/Guest Account](https://support.eufylife.com/s/article/Share-Your-eufySecurity-Devices-With-Your-Family) dedicated to the plugin)
-  - we support Eufy Security OTP validation by email
+  - requires your Eufy Security credentials (we highly recommend to use [Family/Guest Account](https://support.eufylife.com/s/article/Share-Your-eufySecurity-Devices-With-Your-Family) dedicated to the plugin)
+  - we support Eufy Security OTP validation by email and captcha
 
 ### Prerequisites
 
