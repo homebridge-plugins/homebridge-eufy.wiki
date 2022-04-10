@@ -1,5 +1,5 @@
 ## 1. Pre-requirements
-[Create a dedicated admin account for Homebridge Eufy Security Plugin](https://github.com/samemory/homebridge-eufy-security/wiki/Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin)
+[Create a dedicated admin account for Homebridge Eufy Security Plugin](https://github.com/homebridge-eufy-security/plugin/wiki/Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin)
 
 ## 2. Install
 ### Homebridge UI

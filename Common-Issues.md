@@ -22,7 +22,7 @@ then :
 
 Sometimes after upgrading or installing the plugin after a previous version make the plugin unstable. You can reset the configuration by clicking on the "delete" icon when editing the setting of the plugin
 
-![screenshot-192 168 86 159_8581-2021 10 18-12_33_40](https://user-images.githubusercontent.com/3996456/137715034-a85c79be-4aa6-43fa-968a-8414261eb502.png)
+![screenshot-192 168 86 159_8581-2021 10 18-12_33_40](https://raw.githubusercontent.com/wiki/homebridge-eufy-security/plugin/img/reset-config.jpeg)
 
 ### No station with serial number
 If you get this kind of issue:
@@ -37,7 +37,7 @@ It's because you're using a guest account with guest right. This will be fixed b
 
 Most of the time motion detection is not triggered because the security mode `home/away/night/custom` is configured incorrectly. You will need to enable `push notification` likes below : 
 
-![Security Mode settings](https://user-images.githubusercontent.com/3996456/133282369-9f158b52-3f11-4475-85bf-a0ef3d7ee688.jpeg)
+![Security Mode settings](https://raw.githubusercontent.com/wiki/homebridge-eufy-security/plugin/img/enable-push.jpeg)
 
 ### HOOBS
 
