@@ -1,5 +1,5 @@
 <p align="center">
-   <a href="https://github.com/samemory/homebridge-eufy-security"><img src="https://raw.githubusercontent.com/wiki/samemory/homebridge-eufy-security/img/homebridge-eufy-security.png" width="456px"></a>
+   <a href="https://github.com/homebridge-eufy-security/plugin"><img src="https://raw.githubusercontent.com/wiki/homebridge-eufy-security/plugin/img/homebridge-eufy-security.png" width="456px"></a>
 </p>
 <span align="center">
 
@@ -12,7 +12,7 @@ Homebridge plugin to control certain Eufy Security devices
 [![npm](https://img.shields.io/npm/dt/homebridge-eufy-security)](https://www.npmjs.com/package/homebridge-eufy-security)
 
 
-[![npm](https://img.shields.io/npm/v/homebridge-eufy-security/beta?label=beta)](https://github.com/samemory/homebridge-eufy-security/wiki/Beta-Version)
+[![npm](https://img.shields.io/npm/v/homebridge-eufy-security/beta?label=beta)](https://github.com/homebridge-eufy-security/plugin/wiki/Beta-Version)
 [![Discord](https://img.shields.io/discord/432663330281226270?color=728ED5&logo=discord&label=hb-discord)](https://discord.com/channels/432663330281226270/876907345962229791)
 
 </span>
@@ -30,22 +30,22 @@ Homebridge plugin to control certain Eufy Security devices
 
 ### Setup
 
-- [Installation](https://github.com/samemory/homebridge-eufy-security/wiki/Installation)
-- [Configuration](https://github.com/samemory/homebridge-eufy-security/wiki/Configuration)
-- [Beta Version](https://github.com/samemory/homebridge-eufy-security/wiki/Beta-Version)
-- [Node Version](https://github.com/samemory/homebridge-eufy-security/wiki/Node-Version)
-- [Uninstallation](https://github.com/samemory/homebridge-eufy-security/wiki/Uninstallation)
+- [Installation](https://github.com/homebridge-eufy-security/plugin/wiki/Installation)
+- [Configuration](https://github.com/homebridge-eufy-security/plugin/wiki/Configuration)
+- [Beta Version](https://github.com/homebridge-eufy-security/plugin/wiki/Beta-Version)
+- [Node Version](https://github.com/homebridge-eufy-security/plugin/wiki/Node-Version)
+- [Uninstallation](https://github.com/homebridge-eufy-security/plugin/wiki/Uninstallation)
 
 ### Features
 
-- [Supported Devices](https://github.com/samemory/homebridge-eufy-security/wiki/Supported-Devices)
+- [Supported Devices](https://github.com/homebridge-eufy-security/plugin/wiki/Supported-Devices)
 
 ### Help
 
-- [Common Issues](https://github.com/samemory/homebridge-eufy-security/wiki/Common-Issues)
-- [Basic Troubleshooting](https://github.com/samemory/homebridge-eufy-security/wiki/Basic-Troubleshooting)
-- [Support Request](https://github.com/samemory/homebridge-eufy-security/issues/new/choose)
-- [Changelog](https://github.com/samemory/homebridge-eufy-security/blob/master/CHANGELOG.md)
+- [Common Issues](https://github.com/homebridge-eufy-security/plugin/wiki/Common-Issues)
+- [Basic Troubleshooting](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting)
+- [Support Request](https://github.com/homebridge-eufy-security/plugin/issues/new/choose)
+- [Changelog](https://github.com/homebridge-eufy-security/plugin/blob/master/CHANGELOG.md)
 
 ### Supporting
 
