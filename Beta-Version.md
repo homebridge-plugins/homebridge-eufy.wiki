@@ -53,3 +53,22 @@ You will need to restart Homebridge each time you change the version of the plug
 ## Feedback
 
 If you experience an issue with the beta package then do create an issue on GitHub and mention that you are using the beta 😄.
+
+## Build Bropat dev lib
+
+Add submodule and Fetch Dev branch
+```
+git submodule add -b develop https://github.com/bropat/eufy-security-client.git eufy-security-client
+```
+Compil
+```
+cd eufy-security-client/
+npm install
+npm run build
+npm link
+cd ..
+npm add eufy-security-client/
+npm install
+npm run build
+```
+
