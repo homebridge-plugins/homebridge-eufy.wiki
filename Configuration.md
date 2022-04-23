@@ -14,9 +14,18 @@ Add the following to your configuration file in the appropriate place. The follo
 * ⚠️ The `"platform": "EufySecurity"` line **must not** be changed
 * both `username` and `password` are required 
 
-We recommend to [use Family/Guest Account](https://support.eufylife.com/s/article/Share-Your-eufySecurity-Devices-With-Your-Family) dedicated for the plugin instead of your current credential you're using for Eufy Security App. **You must set admin right and not guest rights.**
+We advise you to [use Family/Guest Account](https://support.eufylife.com/s/article/Share-Your-eufySecurity-Devices-With-Your-Family) dedicated for the plugin instead of your current credential you're using for Eufy Security App. **You must set admin right and not guest rights.**
 
 We recommend to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Verification-for-eufySecurity-App).
+
+## Camera or Motion Sensor ?
+Under plugin settings, when clicking on `List Devices`:
+
+<img width="792" alt="image" src="https://user-images.githubusercontent.com/3996456/163710942-957bb35c-1db6-49cc-8b67-1a1342fe3cff.png">
+
+Click on serial number blue link and then select camera :
+
+<img width="407" alt="image" src="https://user-images.githubusercontent.com/3996456/163711005-a4dea6b5-9c42-425f-8d9f-d095b5e82103.png">
 
 ## Optional Settings
 | Entry                  | Type   | Default | Explanation                                                                                                                     |
