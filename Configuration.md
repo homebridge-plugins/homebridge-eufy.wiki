@@ -30,7 +30,6 @@ Click on serial number blue link and then select camera :
 ## Optional Settings
 | Entry                  | Type   | Default | Explanation                                                                                                                     |
 |------------------------|--------|---------|---------------------------------------------------------------------------------------------------------------------------------|
-| `enableCamera`           | bool   | `false`   | Camera seen as Motion Sensor by default, enable this setting to transform as Camera                                             |
 | `pollingIntervalMinutes` | number | `5`       | Polling Interval (in minutes)                                                                                                   |
 | `CameraMaxLivestreamDuration` | number | `30`       | Camera Max Livestream Duration (in seconds)                                                                                                   |
 | `enableDetailedLogging`  | number | `0`       | Becarefull Debug and Insane may contain credential and personnal information which could be use to login into your Eufy Account `(0:Normal/1:Debug/2:Insane)` |
@@ -49,7 +48,6 @@ Here is Config JSON example
     "platform": "EufySecurity",
     "username": "xxxxxxxxxxxxxxx",
     "password": "xxxxxxxxxxxxxxx",
-    "enableCamera": true,
     "pollingIntervalMinutes": 30,
     "hkHome": 1,
     "hkAway": 0,
