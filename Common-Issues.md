@@ -18,6 +18,32 @@ then :
 
 ```sudo npm install homebridge-eufy-security -g```
 
+Also check the following notes about issues when updating the plugin.
+
+### Update issues
+
+Sometimes it can happen that you encounter problems after updating to a new version especially if you're testing new beta versions.
+This can have many causes, but usually has something to do with caching in some form:
+
+- Config-UI cache issues
+
+The new config ui (introduced in 2.0.0) can be the cause of some issues if you didn't empty your browser cache. (see https://github.com/homebridge/plugin-ui-utils/blob/master/DEVELOPMENT.md for reference)
+
+If you experience issues after updating please try to empty the browser cache and reopen the config ui and save your settings once more.
+
+- Plugin cache issues
+
+In rare cases new versions interfere with previous saved settings (e.g. saved station list).
+
+If you have trouble updating or the device list does not update correctly after an update please try reinstall the plugin as stated above.
+Furthermore it can help to remove any cached files for this plugin. Just delete the contents of the following directories:
+
+Linux: `/var/lib/homebridge/eufysecurity/`
+
+Windows: `$HOME$\.homebridge\eufysecurity\`
+
+Depending on your method of installation for homebridge the paths can differ.
+
 ### Configuration issues
 
 Sometimes after upgrading or installing the plugin after a previous version make the plugin unstable. You can reset the configuration by clicking on the "delete" icon when editing the setting of the plugin
@@ -38,6 +64,12 @@ It's because you're using a guest account with guest right. This will be fixed b
 Most of the time motion detection is not triggered because the security mode `home/away/night/custom` is configured incorrectly. You will need to enable `push notification` likes below : 
 
 ![Security Mode settings](./img/enable-push.jpeg)
+
+### Push notification issues
+
+In order to provide 2FA and Captcha Authentication the plugin provides a new config wizard through homebridge-ui in all versions above 2.0.0
+This config ui establishes a new connection to the eufy servers which can in some cases interfere with the main connection of the plugin.
+So if you experience issues with the push notifications please ensure that you have restarted the homebridge plugin every time after you opened the config wizard even if you didn't changed any settings.
 
 ### HOOBS
 
