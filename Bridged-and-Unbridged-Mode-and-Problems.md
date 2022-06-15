@@ -10,13 +10,13 @@ These are technical terms and describe the way a device is added to HomeKit via 
 
 If a device is bridged it is bundled with all other bridged devices within one homebridge instance. This for one means that you usually only have to add the homebridge bridge in HomeKit and all bridged devices will appear automatically by loading the plugin.
 
-However this also can have negative effects. Like when a device is slow in responding it will prevent other devices from responding and so slow down the whole homebridge instance. For this plugin this may be relevant when a camera is taking a snapshot for example. This process can take a few seconds depending on the used configuration and hardware. In this timeframe all other bridged devices can not communicate with HomeKit.
+However this also can have negative effects. Like when a device is slow in responding it will prevent other devices from communicating and so slow down the whole homebridge instance. For this plugin this may be relevant when a camera is taking a snapshot for example. This process can take a few seconds depending on the used configuration and hardware. In this timeframe all other bridged devices can not communicate with HomeKit.
 
 ### Unbridged
 
 Unbridged devices are decoupled from the other devices in a homebridge instance. So the negative effects described above will not happen.
 However these devices will have to be added manually by the user by touching the '+' in HomeKit and choosing 'Add Device'.
-All unbridged devices will usually use the same 8 digit code that is used by your homebridge instance (e.g. 123-45-678).
+All unbridged devices will usually use the same 8 digit code for connecting that is used by your homebridge instance (e.g. 123-45-678).
 
 ### What is a child bridge?
 
