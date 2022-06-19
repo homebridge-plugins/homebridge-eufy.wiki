@@ -115,3 +115,13 @@ Sometimes it can help by running this command
 ### Unable to add camera/device to HomeKit - Changing from bridged to unbridged mode
 
 In some cases it is possible that a device cannot be added through HomeKit. See [Bridged and Unbridged Mode and problems](https://github.com/homebridge-eufy-security/plugin/wiki/Bridged-and-Unbridged-Mode-and-Problems) for the cause and a solution to this problem.
+
+### Unexpected HomeKit behaviour
+
+We try to provide various customisation settings for our users to cover most use cases. As an example you can disable cameras and just use the devices as motion sensors.
+
+However because of these options various glitches can occur in HomeKit (or Homebridge to be more precise). This will most likely happen if you switch from one setting to another. If you used a device as camera and then disabled the camera feature to use it as a motion sensor for example it can happen that you'll see a not functioning camera device nonetheless.
+
+To repair this you can delete the cached accessory that was added by homebridge in the first place and force it to load the new accessory.
+
+You can do this by accessing 'Homebridge Settings' via Homebridge-UI and look for the option 'Remove single cached accessory'. Then remove the device in question and add it again in HomeKit.
