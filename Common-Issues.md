@@ -1,6 +1,6 @@
-You will find some solution provided by the community.
+We're sorry to hear that you have encountered issues with the plugin. Maybe some of these guides can help you resolve this.
 
-Please have a try before opening an issue to us.
+If not feel free to contact uns on [github](https://github.com/homebridge-eufy-security/plugin/issues/new/choose) or [discord](https://discord.gg/hZqqTfjzet)!
 
 ***
 
@@ -8,47 +8,28 @@ Please have a try before opening an issue to us.
 
 Make sure to update to the latest version of the homebridge and the plugin
 
-### Reinstall ?
-
-Uninstall the plugin and reinstall : 
-
-```sudo npm uninstall homebridge-eufy-security -g```
-
-then :
-
-```sudo npm install homebridge-eufy-security -g```
-
-Also check the following notes about issues when updating the plugin.
-
 ### Update issues
 
+Please make sure that you have the newest `npm` version on your system. If you have error messages realted to npm, try googling the specific error first.
+
 Sometimes it can happen that you encounter problems after updating to a new version especially if you're testing new beta versions.
-This can have many causes, but usually has something to do with caching in some form:
-
-- Config-UI cache issues
-
-The new config ui (introduced in 2.0.0) can be the cause of some issues if you didn't empty your browser cache. (see https://github.com/homebridge/plugin-ui-utils/blob/master/DEVELOPMENT.md for reference)
-
-If you experience issues after updating please try to empty the browser cache and reopen the config ui and save your settings once more.
-
-- Plugin cache issues
 
 In rare cases new versions interfere with previous saved settings (e.g. saved station list).
 
-If you have trouble updating or the device list does not update correctly after an update please try reinstall the plugin as stated above.
-Furthermore it can help to remove any cached files for this plugin. Just delete the contents of the following directories:
+If you have trouble updating or the device list does not update correctly after an update please try removing the stored files in the plugins storage path.
+You'll find the necessary steps described [here](./Basic-Troubleshooting.md#reset--clear).
 
-Linux: `/var/lib/homebridge/eufysecurity/`
+### Unexpected HomeKit behaviour
 
-Windows: `$HOME$\.homebridge\eufysecurity\`
+We like to add new functionallity to the plugin. However HomeKit sometimes has a hard time dealing with Accessories that update their features after they were already added to HomeKit. So whenever you change such settings on a device, you have to expect some funny behaviour with it in HomeKit. It might be a good idea to try and remove this particular device from HomeKit and add it again. In most cases it can even be necessary to remove the whole bridge. Therefore we recommened using a child bridge for the plugin and unbridge individual devices where possible. See [Brdiged and Unbridged Mode](./Bridged-and-Unbridged-Mode-and-Problems.md).
 
-Depending on your method of installation for homebridge the paths can differ.
+The common process to solve these issues is:
 
-### Configuration issues
+- Remove the device from HomeKit (Sometimes removing the entire Bridge is necessary)
+- Remove the device from the Homebridge Cache (see [here](./Bridged-and-Unbridged-Mode-and-Problems.md#whats-the-solution))
+- Add the Device (Bridge) again.
 
-Sometimes after upgrading or installing the plugin after a previous version make the plugin unstable. You can reset the configuration by clicking on the "delete" icon when editing the setting of the plugin
 
-![screenshot-192 168 86 159_8581-2021 10 18-12_33_40](./img/reset-config.jpeg)
 
 ### No station with serial number
 If you get this kind of issue:
@@ -59,17 +40,14 @@ This plugin threw an error from the characteristic 'On': Unhandled error thrown 
 
 It's because you're using a guest account with guest right. This will be fixed by giving admin rights through the Eufy App.
 
-### Motion detection issues
+### Devices get no updates (Motion Events, Sensors do not show their correct status, ...)
 
+In order to get the push notifications through the eufy cloud, you'll have to enable the push notifications for the device in the eufy app.
+
+For motion events this would for example look like this:<br>
 Most of the time motion detection is not triggered because the security mode `home/away/night/custom` is configured incorrectly. You will need to enable `push notification` likes below : 
 
-![Security Mode settings](./img/enable-push.jpeg)
-
-### Push notification issues
-
-In order to provide 2FA and Captcha Authentication the plugin provides a new config wizard through homebridge-ui in all versions above 2.0.0
-This config ui establishes a new connection to the eufy servers which can in some cases interfere with the main connection of the plugin.
-So if you experience issues with the push notifications please ensure that you have restarted the homebridge plugin every time after you opened the config wizard even if you didn't changed any settings.
+<img src="./img/enable-push.jpeg" width="400" alt="Security Mode Settings"><br><br>
 
 ### HOOBS
 
@@ -82,15 +60,17 @@ We don't support HOOBS atm, but some people manage to make it work on the 4.0.10
             "platform": "EufySecurity",
             "username": "******@*******.****",
             "password": "*******************",
-            "enableDetailedLogging": 0,
-            "enableCamera": false,
-            "pollingIntervalMinutes": 5,
+            "country": "US",
+            "enableDetailedLogging": false,
+            "pollingIntervalMinutes": 10,
             "ignoreStations": "[]",
             "ignoreDevices": "[]"
         }
     ]
 }
 ```
+
+See [Installation and Configuration](./Installation-and-Configuration.md#4-manual-configuration) for more details.
 
 ### SnapShot image is old
 
@@ -100,28 +80,19 @@ The newest versions of the plugin have configuration settings that let you choos
 
 ### LiveStream
 
-We're sorry to hear that you've livestream issue. Unfortunately, we don't have any long-term solution to provide ATM. Livestream is highly depending of Eufy Security Cloud and your ISP.
-
-Please retry multiple times, before opening an issue. You should at least having the spinner disappear and see the Eufy Security blank screen appear and after 10-30 sec the livestream as well. If after 20 times, it doesn't please open an issue.
-
-Sometimes it can help by running this command
-`sudo npm i ffmpeg-for-homebridge -g`
-
-### Wired Doorbell
-
-[from @dsjackson](https://github.com/samemory/homebridge-eufy-security/discussions/32#discussioncomment-1203911)
-> Another data point to consider/Wired 2K doorbell/Curren Homebridge/...V 1.00-rc.0. Also receiving the "Not Responding" error. Tried re-installing, wizard re-setup, etc. No luck...But then re-tried and disabled Eufy Homebase and two cameras associated with that (which has native Homekit support anyway) via the plugin configuration options. Then...doorbell streaming worked. I have no idea if it was a refresh of the configuration or an actual conflict with Homebase.
+Since naturally the most issues arise with streaming we have a dedicated article regarding [Streaming Issues](./Streaming-Settings.md#basic-troubleshooting). Check it out!
 
 ### Unable to add camera/device to HomeKit - Changing from bridged to unbridged mode
 
 In some cases it is possible that a device cannot be added through HomeKit. See [Bridged and Unbridged Mode and problems](https://github.com/homebridge-eufy-security/plugin/wiki/Bridged-and-Unbridged-Mode-and-Problems) for the cause and a solution to this problem.
 
-### Unexpected HomeKit behaviour
+### HomeKit Secure Video
 
-We try to provide various customisation settings for our users to cover most use cases. As an example you can disable cameras and just use the devices as motion sensors.
+This feature is experimental for now (and only available in 2.2.0-beta versions). There are many requirements to be met, to actually get this feature work properly. The most important are:
 
-However because of these options various glitches can occur in HomeKit (or Homebridge to be more precise). This will most likely happen if you switch from one setting to another. If you used a device as camera and then disabled the camera feature to use it as a motion sensor for example it can happen that you'll see a not functioning camera device nonetheless.
+- Hardware has to be powerful enough to encode the videostream
+- The stream has to meet the requested paramters of the HomeKit Controller. If this is not the case, it might be that the controller ignores the recorded stream.
 
-To repair this you can delete the cached accessory that was added by homebridge in the first place and force it to load the new accessory.
+For now don't expect this feature to run on low end hardware like a NAS or a RPi.
 
-You can do this by accessing 'Homebridge Settings' via Homebridge-UI and look for the option 'Remove single cached accessory'. Then remove the device in question and add it again in HomeKit.
+We have a dedicated wike article to cover this feature more in depth: [HomeKit Secure Video](./HomeKit-Secure-Video.md)

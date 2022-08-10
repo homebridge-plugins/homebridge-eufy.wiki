@@ -1,15 +1,16 @@
 #### Setup
-* [Installation](./Installation)
-* [Configuration](./Configuration)
+* [Installation](./Installation-and-Configuration.md#installation)
+* [Configuration](./Installation-and-Configuration.md#configuration)
+* [Bridged and Unbridged Mode](./Bridged-and-Unbridged-Mode-and-Problems.md)
 * [Beta Version](./Beta-Version)
-* [Node Version](./Node-Version)
 * [Uninstallation](./Uninstallation)
 
 #### Features
-* [Supported Devices](./Supported-Devices)
+* [Streaming](./Streaming-Settings.md)
+* [HomeKit Secure Video](./HomeKit-Secure-Video.md)
 
 #### Help
-* [Common Issues](./Common-Issues)
 * [Basic Troubleshooting](./Basic-Troubleshooting)
+* [Common Issues](./Common-Issues)
 * [Support Request](../issues/new/choose)
 * [Changelog](../blob/master/CHANGELOG.md)

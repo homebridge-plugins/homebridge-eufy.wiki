@@ -1,8 +1,8 @@
-If you're feeling brave, I also have a beta version, often with new features or code changes that needs testing. There are different methods of updating, based on the platform that you are running Homebridge on.
+If you're feeling brave, we also have a beta version, often with new features or code changes that need testing. There are different methods of updating, based on the platform that you are running Homebridge on.
 
 There is no need to uninstall your current version of the plugin for any of these platforms.
 
-The current beta versions of the plugin is: 
+The current beta version of the plugin is: 
 
 [![npm](https://img.shields.io/npm/v/homebridge-eufy-security/beta?label=beta)](https://github.com/homebridge-eufy-security/plugin/wiki/Beta-Version)
 

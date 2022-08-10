@@ -26,26 +26,25 @@ Homebridge plugin to control certain Eufy Security devices
 ### Prerequisites
 
 - To use this plugin, you will need to already have [Homebridge](https://homebridge.io) (at least v1.4.1)  installed. Refer to the links for more information and installation instructions.
-- It is recommended to use the current LTS version of Node, currently v14, however Node v12 is also supported.
+- For configuration Homebridge UI is recommenend. If you have 2FA enabled it is mandatory.
+- It is recommended to use the current LTS version of Node, currently v16.
 
-### Setup
+#### Setup
+* [Installation](./Installation-and-Configuration.md#installation)
+* [Configuration](./Installation-and-Configuration.md#configuration)
+* [Bridged and Unbridged Mode](./Bridged-and-Unbridged-Mode-and-Problems.md)
+* [Beta Version](./Beta-Version)
+* [Uninstallation](./Uninstallation)
 
-- [Installation](https://github.com/homebridge-eufy-security/plugin/wiki/Installation)
-- [Configuration](https://github.com/homebridge-eufy-security/plugin/wiki/Configuration)
-- [Beta Version](https://github.com/homebridge-eufy-security/plugin/wiki/Beta-Version)
-- [Node Version](https://github.com/homebridge-eufy-security/plugin/wiki/Node-Version)
-- [Uninstallation](https://github.com/homebridge-eufy-security/plugin/wiki/Uninstallation)
+#### Features
+* [Streaming](./Streaming-Settings.md)
+* [HomeKit Secure Video](./HomeKit-Secure-Video.md)
 
-### Features
-
-- [Supported Devices](https://github.com/homebridge-eufy-security/plugin/wiki/Supported-Devices)
-
-### Help
-
-- [Common Issues](https://github.com/homebridge-eufy-security/plugin/wiki/Common-Issues)
-- [Basic Troubleshooting](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting)
-- [Support Request](https://github.com/homebridge-eufy-security/plugin/issues/new/choose)
-- [Changelog](https://github.com/homebridge-eufy-security/plugin/blob/master/CHANGELOG.md)
+#### Help
+* [Basic Troubleshooting](./Basic-Troubleshooting)
+* [Common Issues](./Common-Issues)
+* [Support Request](../issues/new/choose)
+* [Changelog](../blob/master/CHANGELOG.md)
 
 ### Supporting
 
