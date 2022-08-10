@@ -17,7 +17,7 @@ Sometimes it can happen that you encounter problems after updating to a new vers
 In rare cases new versions interfere with previous saved settings (e.g. saved station list).
 
 If you have trouble updating or the device list does not update correctly after an update please try removing the stored files in the plugins storage path.
-You'll find the necessary steps described [here](./Basic-Troubleshooting.md#reset--clear).
+You'll find the necessary steps described [here](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting#reset--clear).
 
 ### Unexpected HomeKit behaviour
 
@@ -26,7 +26,7 @@ We like to add new functionallity to the plugin. However HomeKit sometimes has a
 The common process to solve these issues is:
 
 - Remove the device from HomeKit (Sometimes removing the entire Bridge is necessary)
-- Remove the device from the Homebridge Cache (see [here](./Bridged-and-Unbridged-Mode-and-Problems.md#whats-the-solution))
+- Remove the device from the Homebridge Cache (see [here](https://github.com/homebridge-eufy-security/plugin/wiki/Bridged-and-Unbridged-Mode-and-Problems#whats-the-solution))
 - Add the Device (Bridge) again.
 
 
@@ -70,7 +70,7 @@ We don't support HOOBS atm, but some people manage to make it work on the 4.0.10
 }
 ```
 
-See [Installation and Configuration](./Installation-and-Configuration.md#4-manual-configuration) for more details.
+See [Installation and Configuration](https://github.com/homebridge-eufy-security/plugin/wiki/Installation-and-Configuration#4-manual-configuration) for more details.
 
 ### SnapShot image is old
 
@@ -80,7 +80,7 @@ The newest versions of the plugin have configuration settings that let you choos
 
 ### LiveStream
 
-Since naturally the most issues arise with streaming we have a dedicated article regarding [Streaming Issues](./Streaming-Settings.md#basic-troubleshooting). Check it out!
+Since naturally the most issues arise with streaming we have a dedicated article regarding [Streaming Issues](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings.md#basic-troubleshooting). Check it out!
 
 ### Unable to add camera/device to HomeKit - Changing from bridged to unbridged mode
 
@@ -95,4 +95,4 @@ This feature is experimental for now (and only available in 2.2.0-beta versions)
 
 For now don't expect this feature to run on low end hardware like a NAS or a RPi.
 
-We have a dedicated wike article to cover this feature more in depth: [HomeKit Secure Video](./HomeKit-Secure-Video.md)
+We have a dedicated wike article to cover this feature more in depth: [HomeKit Secure Video](https://github.com/homebridge-eufy-security/plugin/wiki/HomeKit-Secure-Video)

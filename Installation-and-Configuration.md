@@ -5,7 +5,7 @@
 - Homebridge installed (>= 1.4.0)
 - Homebridge UI installed (highly recommenend)
 - The supported node versions are v14 and v16
-- [Create a dedicated admin account for Homebridge Eufy Security Plugin](./Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin.md)
+- [Create a dedicated admin account for Homebridge Eufy Security Plugin](https://github.com/homebridge-eufy-security/plugin/wiki/Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin)
 
 ## 2. Install
 - #### Via Homebridge UI
@@ -34,13 +34,13 @@ And voila your supported Eufy Security devices _should_ be added to your Homebri
 
 After installation of the plugin a configuration pop up will autoamtically appear. If it does not, simply go to the 'Plugins' page and click 'Settings' on the plugin tile.
 
-You will be greeted with a login page. Please enter your eufy credentials for the [dedicated admin account](./Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin.md). It is important to choose the same country that you have set up in your eufy account!
+You will be greeted with a login page. Please enter your eufy credentials for the [dedicated admin account](https://github.com/homebridge-eufy-security/plugin/wiki/Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin). It is important to choose the same country that you have set up in your eufy account!
 
-<img src="https://github.com/thieren/Homebridge-eufy-plugin/blob/wiki-content/media/wiki/login.png" width="600">
+<img src="./img/login.png" width="600">
 
 If you have enabled 2FA the config ui will guide you through the process. After successfully logging in, you should see an overview of the eufy devices that are connected to your account.
 
-<img src="https://github.com/thieren/Homebridge-eufy-plugin/blob/wiki-content/media/wiki/device-overview.png" width="600">
+<img src="./img/device-overview.png" width="600">
 
 ## 2. Initial Configuration
 
@@ -49,10 +49,10 @@ The available settings for every device depend on the type of device. **Please t
 
 ### 2.1 Plugin Settings
 
-<img src="https://github.com/thieren/Homebridge-eufy-plugin/blob/wiki-content/media/wiki/plugin-settings.png" width="400">
+<img src="./img/plugin-settings.png" width="400">
 
 Here you can change some settings reagarding the overall behaviour of the plugin.<br>
-Also you can download log files if you have trouble with the plugin, or you can remove all associated files from the homebridge storage path. See [Reset/Clear](./Basic-Troubleshooting.md#reset--clear) for more information.
+Also you can download log files if you have trouble with the plugin, or you can remove all associated files from the homebridge storage path. See [Reset/Clear](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting#reset--clear) for more information.
 
 ### 2.2 Device Settings
 
@@ -66,20 +66,20 @@ Most settings are self-explanatory, but here are some tipps to get you started:
 
 - Audio is **not** enabled by default.
 
-- Please consider unbridging devices if it is available, since this can improve stability. See [Unbridged and Bridged Mode](./Bridged-and-Unbridged-Mode-and-Problems.md) for more information.
+- Please consider unbridging devices if it is available, since this can improve stability. See [Unbridged and Bridged Mode](https://github.com/homebridge-eufy-security/plugin/wiki/Bridged-and-Unbridged-Mode-and-Problems) for more information.
 
 - Depending on your hardware please be cautious. It might well be that a Raspberry Pi is not capable of streaming, delivering up-to-date snapshots and process the data needed for HomeKit Secure Video at the same time.
 
-A detailed overview over the advanced settings regarding streaming can be found [here](./Streaming-Settings.md#advanced-video-config-settings-explained)
+A detailed overview over the advanced settings regarding streaming can be found [here](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings#advanced-video-config-settings-explained)
 
-A guide to HomeKit Secure Video can be found [here](./HomeKit-Secure-Video.md)
+A guide to HomeKit Secure Video can be found [here](https://github.com/homebridge-eufy-security/plugin/wiki/HomeKit-Secure-Video)
 
 ## 3. Check the offical eufy App
 
 Allthough the plugin incorporates a lot of own functionality, many of it is dependend on the data provided by the eufy devices. Some settings can only be made in the official eufy app. A few examples are:
 
-- Settings for input stream quality (that's then encoded for HomeKit). See [here](./Streaming-Settings.md#basic-troubleshooting).
-- Settings for push notifications. These are necessary to update the devices status reliably. See [here](./Common-Issues.md#devices-get-no-updates-motion-events-sensors-do-not-show-their-correct-status).
+- Settings for input stream quality (that's then encoded for HomeKit). See [here](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings#basic-troubleshooting).
+- Settings for push notifications. These are necessary to update the devices status reliably. See [here](https://github.com/homebridge-eufy-security/plugin/wiki/Common-Issues#devices-get-no-updates-motion-events-sensors-do-not-show-their-correct-status).
 - Settings for motion detection.
 - ...
 
@@ -115,7 +115,7 @@ We recommend to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Ver
 |------------------------|--------|---------|---------------------------------------------------------------------------------------------------------------------------------|
 | `pollingIntervalMinutes` | number | `10`       | This setting sets the period in minutes at which the client will refresh the devices data from the eufy cloud. _Normal updates will be gotten through push notifications._                                                                                                   |
 | `CameraMaxLivestreamDuration` | number | `30`       | How long before a livestream is automatically ended. (in seconds)                                                                                                   |
-| `enableDetailedLogging`  | boolean | `false`       | This enables debug messages in the log output. See [Logging](./Basic-Troubleshooting.md#enable-logging) for more detail. |
+| `enableDetailedLogging`  | boolean | `false`       | This enables debug messages in the log output. See [Logging](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting#enable-logging) for more detail. |
 | `ignoreStations`         | array  | `[]`      | Serial numbers of stations to ignore listed here (separated by a comma)                                                             |
 | `ignoreDevices`          | array  | `[]`      | Serial numbers of devices to ignore listed here (separated by a comma)                                                                                                |
 | `hkHome`                 | number | `1`       | Change how Home mode in the HomeKit security system is mapped to the modes in the Eufy App                                      |

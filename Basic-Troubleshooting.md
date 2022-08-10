@@ -21,7 +21,7 @@ _All log files be rotated daily. So if you see a `****.log.0` file that is the f
 
 After you have enabled the debug mode, restarted the plugin and reproduced your issue, you can download the logs via the configuration screen again. You'll find the 'Download' button under 'Plugin Settings'.
 
-_Notice:_ There is another debug mode for the individual ffmpeg processes. See [Streaming](./Streaming-Settings.md#advanced-video-config-settings-explained) for mor detail.
+_Notice:_ There is another debug mode for the individual ffmpeg processes. See [Streaming](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings.md#advanced-video-config-settings-explained) for mor detail.
 
 ## Reset / Clear
 

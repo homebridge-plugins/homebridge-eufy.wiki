@@ -12,5 +12,5 @@
 #### Help
 * [Basic Troubleshooting](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting)
 * [Common Issues](https://github.com/homebridge-eufy-security/plugin/wiki/Common-Issues)
-* [Support Request](../issues/new/choose)
-* [Changelog](../blob/master/CHANGELOG.md)
+* [Support Request](https://github.com/homebridge-eufy-security/plugin/issues/new/choose)
+* [Changelog](https://github.com/homebridge-eufy-security/plugin/blob/master/CHANGELOG.md)

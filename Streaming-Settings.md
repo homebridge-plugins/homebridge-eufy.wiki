@@ -41,7 +41,7 @@ Be advised that the app seems to claim, that a NAS is required to activate this 
 
 To use your camera with the plugin it's best to set it up using the configuration wizard in Homebridge UI. Just click on settings and log in using your eufy credentials.
 
-It should load an overview with the devices that are linked to your account. You can click on any device to access it's specific settings in the plugin. See also [Installation and Configuration](./Installation-and-Configuration.md#22-device-settings).
+It should load an overview with the devices that are linked to your account. You can click on any device to access it's specific settings in the plugin. See also [Installation and Configuration](https://github.com/homebridge-eufy-security/plugin/wiki/Installation-and-Configuration#22-device-settings).
 
 **Most cameras are loaded as bare motion sensors by default. You'll have to enable the camera mode in the devices settings manually. Doorbells on the other hand are always recognized as cameras by default.**
 
@@ -108,7 +108,7 @@ This section tries to help you if your streaming isn't working.
 
 *Try the next few advices step by step. You'll have to restart the plugin after each change and try streaming afterwards.*
 
-- Enable debug messages (you'll find the instructions [here](./Basic-Troubleshooting.md#enable-logging)) and look for error messages in the log output
+- Enable debug messages (you'll find the instructions [here](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting#enable-logging)) and look for error messages in the log output
 - If the log says that a ffmpeg process failed, enable `ffmpeg debug` also (see above for more detail)
 - If your device is connected through a Homebase try restarting the station (Cut the power and reconnect it).<br>
   Also look for a red light on the Homebase indicating an issue with the network connection.
@@ -130,7 +130,7 @@ If one of these steps helps with your streaming you can try and enable the other
 
 - ### livestreams abort after approximately 30 seconds
 
-  There is an option in the 'Plugin Settings' that determines how long a livestream will be kept alive. Try a higher value here. (See [Configuration](./Installation-and-Configuration.md#optional-settings))
+  There is an option in the 'Plugin Settings' that determines how long a livestream will be kept alive. Try a higher value here. (See [Configuration](https://github.com/homebridge-eufy-security/plugin/wiki/Installation-and-Configuration#optional-settings))
   <br><br>
 
 - ### Livestreaming won't start and an error 'Local livestream didn't start in time.' occurs
@@ -152,7 +152,7 @@ If one of these steps helps with your streaming you can try and enable the other
 
   This can have multiple causes ranging from the hardware not powerful enough to things that seem unrelated (like the snapshot handling method).
   Please try all the options mentioned in [Basic troubleshooting](#basic-troubleshooting) above.<br>
-  Since Homebridge is executing the requests in a strict order, this might also be caused by another eufy device stalling the stream request for some time. You could try 'unbridging' the device and see if this helps. See [here](./Bridged-and-Unbridged-Mode-and-Problems.md) for more details.
+  Since Homebridge is executing the requests in a strict order, this might also be caused by another eufy device stalling the stream request for some time. You could try 'unbridging' the device and see if this helps. See [here](https://github.com/homebridge-eufy-security/plugin/wiki/Bridged-and-Unbridged-Mode-and-Problems) for more details.
 
   As mentioned above Homebridge is executing the requests in a strict order. That's why snapshots can have an influence on start up times of streams. If you open the Home app HomeKit will request the latest snapshot of the camera. Some snapshot handling methods startup the camera in the background and try to get an up-to-date image. However any subsequent request (like starting a stream) is delayed until this snapshot request is fulfilled or rejected. So choosing the 'Cloud Snapshot' option ensures that snapshot requests are fulfilled as quickly as possible, hence not stalling any other requests.<br><br>
 
@@ -177,6 +177,6 @@ If one of these steps helps with your streaming you can try and enable the other
 
   As written above there can be a lot of causes for faulty streams. Please also consider that there is a network issue, that prevents proper streaming or even communicating with the eufy cloud in general.
 
-  Also consider the options described in [Basic Troubleshooting](./Basic-Troubleshooting.md), since it might also help to remove the device from HomeKit and add it again, and so on.
+  Also consider the options described in [Basic Troubleshooting](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting), since it might also help to remove the device from HomeKit and add it again, and so on.
 
   If you still have no luck, feel free to contact us on [github](https://github.com/homebridge-eufy-security/plugin/issues/new/choose) or [discord](https://discord.gg/hZqqTfjzet).

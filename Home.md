@@ -30,21 +30,21 @@ Homebridge plugin to control certain Eufy Security devices
 - It is recommended to use the current LTS version of Node, currently v16.
 
 #### Setup
-* [Installation](./Installation-and-Configuration.md#installation)
-* [Configuration](./Installation-and-Configuration.md#configuration)
-* [Bridged and Unbridged Mode](./Bridged-and-Unbridged-Mode-and-Problems.md)
-* [Beta Version](./Beta-Version)
-* [Uninstallation](./Uninstallation)
+* [Installation](https://github.com/homebridge-eufy-security/plugin/wiki/Installation-and-Configuration#installation)
+* [Configuration](https://github.com/homebridge-eufy-security/plugin/wiki/Installation-and-Configuration#configuration)
+* [Bridged and Unbridged Mode](https://github.com/homebridge-eufy-security/plugin/wiki/Bridged-and-Unbridged-Mode-and-Problems)
+* [Beta Version](https://github.com/homebridge-eufy-security/plugin/wiki/Beta-Version)
+* [Uninstallation](https://github.com/homebridge-eufy-security/plugin/wiki/Uninstallation)
 
 #### Features
-* [Streaming](./Streaming-Settings.md)
-* [HomeKit Secure Video](./HomeKit-Secure-Video.md)
+* [Streaming](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings)
+* [HomeKit Secure Video](https://github.com/homebridge-eufy-security/plugin/wiki/HomeKit-Secure-Video)
 
 #### Help
-* [Basic Troubleshooting](./Basic-Troubleshooting)
-* [Common Issues](./Common-Issues)
-* [Support Request](../issues/new/choose)
-* [Changelog](../blob/master/CHANGELOG.md)
+* [Basic Troubleshooting](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting)
+* [Common Issues](https://github.com/homebridge-eufy-security/plugin/wiki/Common-Issues)
+* [Support Request](https://github.com/homebridge-eufy-security/plugin/issues/new/choose)
+* [Changelog](https://github.com/homebridge-eufy-security/plugin/blob/master/CHANGELOG.md)
 
 ### Supporting
 
