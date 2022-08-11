@@ -135,7 +135,9 @@ If one of these steps helps with your streaming you can try and enable the other
 
 - ### Livestreaming won't start and an error 'Local livestream didn't start in time.' occurs
 
-  It is not yet clear what is causing this issue. It might be related to weak hardware and maybe network issues that cause the plugin to not get the requested p2p/local livestream in time. There are a few things you can try:
+  Usually the plugin tells the device to start the local livestream which in effect sends the livestream started event and after that the video and audio data are transmitted. This error means that this procedure could not be executed sucessfully.
+
+  It can have various causes why this fails. Maybe your hardware has trouble processing the raw video data in time, or network issues prevent the livestream from starting. You can try these steps to solve this:
   
   - Check your codec and quality settings in the official eufy App. Set them to low, and test again. This reduces the amount of data in the videostream and can mitigate the issue in that way.
   - Check your Homebase and try to restart it. Sometimes it causes network issues. If it has a red led light, this is most likely the cause. 
@@ -143,7 +145,7 @@ If one of these steps helps with your streaming you can try and enable the other
 
 - ### ffmpeg not found
 
-  We use a node package (`ffmpeg-for-homebridge`) that ships with a precompiled ffmpeg executable with all necessary codecs compiled. However in rare cases it might not be recognized properly by the plugin. Some users have reported that installing the package globally can help with these issues.<br>
+  We use a npm package (`ffmpeg-for-homebridge`) that ships with a precompiled ffmpeg executable with all necessary codecs compiled. However in rare cases it might not be recognized properly by the plugin. Some users have reported that installing the package globally can help with these issues.<br>
 
   `sudo npm install -g ffmpeg-for-homebridge`
   <br><br>
