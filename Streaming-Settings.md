@@ -143,6 +143,11 @@ If one of these steps helps with your streaming you can try and enable the other
   - Check your Homebase and try to restart it. Sometimes it causes network issues. If it has a red led light, this is most likely the cause. 
   <br><br>
 
+- ### Livestreams not working when using homebridge with Hyper-V guest OS
+
+  There seems to be an issue with the virtual network drivers of Hyper-V guest systems. This causes the video data stream to fail early. You can read more about this [here](https://github.com/bropat/eufy-security-client/issues/185).
+  <br><br>
+
 - ### ffmpeg not found
 
   We use a npm package (`ffmpeg-for-homebridge`) that ships with a precompiled ffmpeg executable with all necessary codecs compiled. However in rare cases it might not be recognized properly by the plugin. Some users have reported that installing the package globally can help with these issues.<br>
