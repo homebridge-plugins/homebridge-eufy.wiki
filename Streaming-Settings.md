@@ -45,7 +45,7 @@ It should load an overview with the devices that are linked to your account. You
 
 **Most cameras are loaded as bare motion sensors by default. You'll have to enable the camera mode in the devices settings manually. Doorbells on the other hand are always recognized as cameras by default.**
 
-<img src="https://github.com/thieren/Homebridge-eufy-plugin/blob/wiki-content/media/wiki/camera-mode.png" width="600">
+<img src="./img/camera-mode.png" width="600">
 
 ## The Streaming Process
 
@@ -63,7 +63,7 @@ By default it will use a H264 Encoder and try to fulfill the requested streaming
 
 You can choose the different presets by selecting the device in the config ui and go to 'Advanced Video Config'. All current presets only affect the video processing for now (not audio).
 
-<img src="https://github.com/thieren/Homebridge-eufy-plugin/blob/wiki-content/media/wiki/presets.png" width="600">
+<img src="./img/presets.png" width="600">
 
 - **No Preset**: This is the default option. The complete input will be encoded with the `libx264` codec to match the requested stream resolution, fps and bitrate.
 
