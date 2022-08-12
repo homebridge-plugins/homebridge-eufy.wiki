@@ -10,7 +10,7 @@ Make sure to update to the latest version of the homebridge and the plugin
 
 ### Update issues
 
-Please make sure that you have the newest `npm` version on your system. If you have error messages realted to npm, try googling the specific error first.
+**Please make sure that you have the newest `npm` version on your system. If you have error messages realted to npm, try googling the specific error first.**
 
 Sometimes it can happen that you encounter problems after updating to a new version especially if you're testing new beta versions.
 

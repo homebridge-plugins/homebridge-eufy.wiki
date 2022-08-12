@@ -68,7 +68,7 @@ You can choose the different presets by selecting the device in the config ui an
 - **No Preset**: This is the default option. The complete input will be encoded with the `libx264` codec to match the requested stream resolution, fps and bitrate.
 
 - Preset **Copy**: This will forward the incoming video data to the HomeKit Controller without encoding it to the requested parameters. Since this does not run any encoding process on the video stream, this can have extreme performance and quality advantages.<br>
-However some users report frame skipping. This is likely caused by the high bitrate of the video stream which cannot be properly handled by the HomeKit Controller.<br>
+However some users report frame skipping. This is likely caused by the high bitrate of the video stream which cannot be properly handled by the HomeKit Controller. You could try and reduce the stream quality in the official eufy app in that case.<br>
 Other users report no issues with this setting at all. So go ahead and test it.<br>
 Additionally the video and audio encodings will be run as separate ffmpeg proceses. This can lead to quicker stream start times.
 
