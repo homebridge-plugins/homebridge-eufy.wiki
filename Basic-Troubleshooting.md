@@ -5,6 +5,9 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 ## Enable Logging
 
 The first thing to do if you have trouble with the plugin, is to enable debug messages. This will tell the plugin to write a lot more data about the underlying processes into the homebridge log.<br>
+
+<img src="./img/enable-debug.png" width="600">
+
 Also this will save all log messages to the plugin storage path. The storage path is one of the first messages printed out by the plugin if you restart homebridge. There you will find:
 
 | log file | Description |
