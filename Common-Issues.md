@@ -21,7 +21,7 @@ You'll find the necessary steps described [here](https://github.com/homebridge-e
 
 ### Unexpected HomeKit behaviour
 
-We like to add new functionallity to the plugin. However HomeKit sometimes has a hard time dealing with Accessories that update their features after they were already added to HomeKit. So whenever you change such settings on a device, you have to expect some funny behaviour with it in HomeKit. It might be a good idea to try and remove this particular device from HomeKit and add it again. In most cases it can even be necessary to remove the whole bridge. Therefore we recommened using a child bridge for the plugin and unbridge individual devices where possible. See [Brdiged and Unbridged Mode](./Bridged-and-Unbridged-Mode-and-Problems.md).
+We like to add new functionallity to the plugin. However HomeKit sometimes has a hard time dealing with Accessories that update their features after they were already added to HomeKit. So whenever you change such settings on a device, you have to expect some funny behaviour with it in HomeKit. It might be a good idea to try and remove this particular device from HomeKit and add it again. In most cases it can even be necessary to remove the whole bridge. Therefore we recommened using a child bridge for the plugin and unbridge individual devices where possible. See [Bridged and Unbridged Mode](./Bridged-and-Unbridged-Mode-and-Problems).
 
 The common process to solve these issues is:
 
