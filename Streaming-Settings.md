@@ -140,7 +140,10 @@ If one of these steps helps with your streaming you can try and enable the other
   It can have various causes why this fails. Maybe your hardware has trouble processing the raw video data in time, or network issues prevent the livestream from starting. You can try these steps to solve this:
   
   - Check your codec and quality settings in the official eufy App. Set them to low, and test again. This reduces the amount of data in the videostream and can mitigate the issue in that way.
-  - Check your Homebase and try to restart it. Sometimes it causes network issues. If it has a red led light, this is most likely the cause. 
+  - Check your Homebase and try to restart it. Sometimes it causes network issues. If it has a red led light, this is most likely the cause.
+  - In rare cases it might be, that the eufy servers blocked your public IP address from requesting anything from the servers. (This will be indicated by a red led light usually)
+    If that is the case a connection to the station/device might not be possible for the client. You can therefore try to reset your internet connection and get a new public IP adress.<br>
+    _This might be caused by restarting the plugin multiple times, so that the servers think you are not a valid user._
   <br><br>
 
 - ### Livestreams not working when using homebridge with Hyper-V guest OS
