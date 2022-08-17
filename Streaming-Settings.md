@@ -133,17 +133,19 @@ If one of these steps helps with your streaming you can try and enable the other
   There is an option in the 'Plugin Settings' that determines how long a livestream will be kept alive. Try a higher value here. (See [Configuration](https://github.com/homebridge-eufy-security/plugin/wiki/Installation-and-Configuration#optional-settings))
   <br><br>
 
-- ### Livestreaming won't start and an error 'Local livestream didn't start in time.' occurs
+- ### Livestreaming won't start and/or an error 'Local livestream didn't start in time.' occurs
 
   Usually the plugin tells the device to start the local livestream which in effect sends the livestream started event and after that the video and audio data are transmitted. This error means that this procedure could not be executed sucessfully.
 
   It can have various causes why this fails. Maybe your hardware has trouble processing the raw video data in time, or network issues prevent the livestream from starting. You can try these steps to solve this:
   
   - Check your codec and quality settings in the official eufy App. Set them to low, and test again. This reduces the amount of data in the videostream and can mitigate the issue in that way.
-  - Check your Homebase and try to restart it. Sometimes it causes network issues. If it has a red led light, this is most likely the cause.
+  - If you have really slow hardware (like a nas) it might be overloaded by the workload. Try reducing the quality settings in the devices [video config](#presets). A good starting point is the 'Performance' preset.
+  - Check your Homebase and try to restart it. Sometimes the problem is caused by network issues. If it has a red led light, this is most likely the cause.
   - In rare cases it might be, that the eufy servers blocked your public IP address from requesting anything from the servers. (This will be indicated by a red led light usually)
     If that is the case a connection to the station/device might not be possible for the client. You can therefore try to reset your internet connection and get a new public IP adress.<br>
     _This might be caused by restarting the plugin multiple times, so that the servers think you are not a valid user._
+    You can also try to login using a different eufy account. See [here](./Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin) about adding additional accounts to your home.
   <br><br>
 
 - ### Livestreams not working when using homebridge with Hyper-V guest OS
