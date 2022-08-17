@@ -1,10 +1,14 @@
-If you're feeling brave, we also have a beta version, often with new features or code changes that need testing. There are different methods of updating, based on the platform that you are running Homebridge on.
+If you're feeling brave, we also have a beta or release candidate version, often with new features or code changes that need testing. There are different methods of updating, based on the platform that you are running Homebridge on.
 
 There is no need to uninstall your current version of the plugin for any of these platforms.
 
 The current beta version of the plugin is: 
 
 [![npm](https://img.shields.io/npm/v/homebridge-eufy-security/beta?label=beta)](https://github.com/homebridge-eufy-security/plugin/wiki/Beta-Version)
+
+The current release candidate version of the plugin is: 
+
+[![npm](https://img.shields.io/npm/v/homebridge-eufy-security/beta?label=rc)](https://github.com/homebridge-eufy-security/plugin/wiki/Beta-Version)
 
 
 ### Homebridge (UI)
@@ -28,6 +32,10 @@ To install the beta version:
 
     docker exec <container-name> npm install homebridge-eufy-security@beta
 
+To install the release candidate version:
+
+    docker exec <container-name> npm install homebridge-eufy-security@rc
+
 To revert back to the latest stable version:
 
     docker exec <container-name> npm install homebridge-eufy-security@latest
@@ -43,6 +51,10 @@ To install the beta, run the following command in your Homebridge terminal.
 or if you wish specific version of a beta
 
     sudo npm install homebridge-eufy-security@1.1.1-beta.39 -g
+
+To install the release candidate, run the following command in your Homebridge terminal.
+
+    sudo npm install homebridge-eufy-security@rc -g
 
 To revert back to the stable version, run the following command in your Homebridge terminal.
 
