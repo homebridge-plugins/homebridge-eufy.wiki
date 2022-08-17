@@ -144,7 +144,7 @@ If one of these steps helps with your streaming you can try and enable the other
   - Check your Homebase and try to restart it. Sometimes the problem is caused by network issues. If it has a red led light, this is most likely the cause.
   - In rare cases it might be, that the eufy servers blocked your public IP address from requesting anything from the servers. (This will be indicated by a red led light usually)
     If that is the case a connection to the station/device might not be possible for the client. You can therefore try to reset your internet connection and get a new public IP adress.<br>
-    _This might be caused by restarting the plugin multiple times, so that the servers think you are not a valid user._
+    _This might be caused by restarting the plugin multiple times, so that the servers think you are not a valid user._<br>
     You can also try to login using a different eufy account. See [here](./Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin) about adding additional accounts to your home.
   <br><br>
 
