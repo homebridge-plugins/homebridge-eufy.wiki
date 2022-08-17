@@ -2,13 +2,9 @@ If you're feeling brave, we also have a beta or release candidate version, often
 
 There is no need to uninstall your current version of the plugin for any of these platforms.
 
-The current beta version of the plugin is: 
+The current beta version of the plugin is:  [![npm](https://img.shields.io/npm/v/homebridge-eufy-security/beta?label=beta)](https://github.com/homebridge-eufy-security/plugin/wiki/RC---Beta-Version)
 
-[![npm](https://img.shields.io/npm/v/homebridge-eufy-security/beta?label=beta)](https://github.com/homebridge-eufy-security/plugin/wiki/RC---Beta-Version)
-
-The current release candidate version of the plugin is: 
-
-[![npm](https://img.shields.io/npm/v/homebridge-eufy-security/rc?label=rc)](https://github.com/homebridge-eufy-security/plugin/wiki/RC---Beta-Version)
+The current release candidate version of the plugin is:  [![npm](https://img.shields.io/npm/v/homebridge-eufy-security/rc?label=rc)](https://github.com/homebridge-eufy-security/plugin/wiki/RC---Beta-Version)
 
 
 ### Homebridge (UI)
