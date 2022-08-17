@@ -8,7 +8,7 @@ The current beta version of the plugin is:
 
 The current release candidate version of the plugin is: 
 
-[![npm](https://img.shields.io/npm/v/homebridge-eufy-security/beta?label=rc)](https://github.com/homebridge-eufy-security/plugin/wiki/RC---Beta-Version)
+[![npm](https://img.shields.io/npm/v/homebridge-eufy-security/rc?label=rc)](https://github.com/homebridge-eufy-security/plugin/wiki/RC---Beta-Version)
 
 
 ### Homebridge (UI)
