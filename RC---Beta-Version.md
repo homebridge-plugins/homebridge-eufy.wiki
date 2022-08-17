@@ -80,3 +80,35 @@ npm install
 npm run build
 ```
 
+---
+
+# Current Beta - New Features
+
+## HomeKit Secure Video
+
+The current beta introduces HomeKit Secure Video. This feature is very experimental at the current state. There are some users that report very good results, while others have serious issues. The main things to consider are:
+
+- Do you have a powerful enough system running homebridge, that can handle encoding the recording and the stream at the same time.
+- For now there are known issues regarding motion detection and RTSP streams
+- This feature will most likely not work very well with battery powered devices, since the battery depletion will be relatively high.
+- Apples Servers are very picky regarding the stream configuration, so if no timeline appears in the Home App, it might well be, that the recording is discarded. You'll have to be willing to fiddle with the settings to get this working.
+
+There will be a dedicated wiki article for [HomeKit Secure Video](./HomeKit-Secure-Video).
+
+There is also an ongoing community discussion, which might help you getting started: [Thread](https://github.com/homebridge-eufy-security/plugin/discussions/144)
+
+Also have a look at the original [issue](https://github.com/homebridge-eufy-security/plugin/issues/6).
+
+## Experimental Mode
+
+This beta introduces 'Experimental Mode', which can be enabled via the 'Plugin Settings'.
+
+<img src="./img/experimental-mode.png" width="650">
+<p></p>
+
+This can be used to change the behaviour of eufy devices in a way, that is not officially supported by eufy itself.<br />
+Please be advised that this can have negative side-effects. We are not reliable for unwanted behaviour or damages that might result by this.<br />
+
+The current supported changes are:
+
+- Enable RTSP streaming on devices, which are not natively able to utilise RTSP.
