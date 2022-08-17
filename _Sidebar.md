@@ -3,6 +3,7 @@
 * [Configuration](https://github.com/homebridge-eufy-security/plugin/wiki/Installation-and-Configuration#configuration)
 * [Bridged and Unbridged Mode](https://github.com/homebridge-eufy-security/plugin/wiki/Bridged-and-Unbridged-Mode-and-Problems)
 * [Beta Version](https://github.com/homebridge-eufy-security/plugin/wiki/RC---Beta-Version)
+  * [New Features](./RC---Beta-Version#current-beta---new-features)
 * [Uninstallation](https://github.com/homebridge-eufy-security/plugin/wiki/Uninstallation)
 
 #### Features
