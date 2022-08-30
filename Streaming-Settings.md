@@ -150,7 +150,8 @@ If one of these steps helps with your streaming you can try and enable the other
 
 - ### Livestreams not working when using homebridge with Hyper-V guest OS
 
-  There seems to be an issue with the virtual network drivers of Hyper-V guest systems. This causes the video data stream to fail early. You can read more about this [here](https://github.com/bropat/eufy-security-client/issues/185).
+  There seems to be an issue with the virtual network drivers of Hyper-V guest systems. This causes the video data stream to fail early. You can read more about this [here](https://github.com/bropat/eufy-security-client/issues/185).<br>
+  - Possible solutions to this can be found [here](https://github.com/bropat/eufy-security-client/issues/185#issuecomment-1229812627) and [here](https://github.com/bropat/eufy-security-ws/issues/130#issuecomment-1229479950).
   <br><br>
 
 - ### ffmpeg not found
