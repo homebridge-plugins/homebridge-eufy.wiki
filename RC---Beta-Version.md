@@ -64,6 +64,22 @@ If you experience an issue with the beta package then do create an issue on GitH
 
 ## Build Bropat dev lib
 
+### Prepare
+Create a new file `/etc/profile.d/nvm.sh`
+```
+#!/bin/bash
+export PATH="/opt/homebridge/bin:$PATH"
+```
+Then
+```
+git clone https://github.com/homebridge-eufy-security/plugin.git homebridge-eufy-security
+cd homebridge-eufy-security
+npm install
+npm run build
+npm link
+```
+### Build
+
 Add submodule and Fetch Dev branch
 ```
 git submodule add -b develop https://github.com/bropat/eufy-security-client.git eufy-security-client
