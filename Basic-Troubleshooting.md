@@ -13,8 +13,9 @@ Also this will save all log messages to the plugin storage path. The storage pat
 | log file | Description |
 |----------|-------------|
 | log-lib.log | All messages relating to the plugin. |
-| config-ui.log | This file contains information about the login process and the behaviuor of the config ui screen. |
 | eufy-log.log | This file contains information about the `eufy-security-client` library. |
+| configui-server.log | This file contains information about the login process and the behaviuor of the config ui screen. |
+| configui-lib.log | This file contains information about the `eufy-security-client` library of the config ui screen. |
 
 _All log files be rotated daily. So if you see a `****.log.0` file that is the file from yesterday._
 
