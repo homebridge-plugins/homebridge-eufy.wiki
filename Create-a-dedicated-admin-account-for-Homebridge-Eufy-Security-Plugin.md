@@ -16,7 +16,7 @@ Using the same account for both the Eufy App and the Eufy Security Plugin can so
 
 2. **Invite the New Account**:
    - Login with your main account.
-   - To share access:
+   - To share access (choose one of the methods):
      - **Share Home**: Go to Side Menu > Share Management > Share Home > Invite > Enter the new email address.
      - **Share Device**: Go to Side Menu > Share Management > Share Device > Invite > Choose Admin/Guest > Select the associated device > Enter the new email address.
 
