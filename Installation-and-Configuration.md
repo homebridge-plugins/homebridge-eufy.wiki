@@ -1,22 +1,23 @@
-# Installation
+# Installation and Configuration
 
 ## 1. Pre-requirements
+- **Homebridge**: Ensure you have Homebridge installed (version >= 1.6.0).
+- **Homebridge UI**: It's highly recommended to have the Homebridge UI installed.
+- **Node Versions**: The plugin supports node versions v18.
+- **Dedicated Admin Account**: Before proceeding, [create a dedicated admin account](https://github.com/homebridge-eufy-security/plugin/wiki/Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin) for the plugin.
 
-- Homebridge installed (>= 1.4.0)
-- Homebridge UI installed (highly recommenend)
-- The supported node versions are v14 and v16
-- [Create a dedicated admin account for Homebridge Eufy Security Plugin](https://github.com/homebridge-eufy-security/plugin/wiki/Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin)
+## **Installation**
 
-## 2. Install
-- #### Via Homebridge UI
+### Via Homebridge UI
+1. Navigate to the 'Plugins' page.
+2. Search for `homebridge-eufy-security`.
+3. Click 'Install'.
 
-  Simply go to the 'Plugins' page, search homebridge-eufy-security and click 'Install'.
-
-- #### Manually
-
-  This will only work if you are using a platform which installs plugins globally.
-
-    sudo npm i homebridge-eufy-security -g
+### Manual Installation
+For platforms that support global plugin installations:
+```bash
+sudo npm i homebridge-eufy-security -g
+```
 
 ## 3. Configure
 
