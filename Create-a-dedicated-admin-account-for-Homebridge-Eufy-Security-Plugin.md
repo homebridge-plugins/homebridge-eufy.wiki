@@ -1,27 +1,38 @@
-Using the same account for Eufy App and Eufy Security Plugin can lead to some misbehaviour and 
+# Setting Up a Dedicated Admin Account for Homebridge Eufy Security Plugin
 
-Please follow this guide to create a dedicated admin account for Homebridge Eufy Security Plugin :
- 
-> **Note:**
-> There are two kinds of share approaches in the new eufySecurity app version (v4.0 or above): Share Home & Share Device
-> For some devices, you are able to share the device directly from the page of product settings.
-> make sure there is no space when you enter the email address
+Using the same account for both the Eufy App and the Eufy Security Plugin can sometimes cause unexpected issues. To ensure smooth operation, it's recommended to create a dedicated admin account for the Homebridge Eufy Security Plugin. Follow the steps below to set it up:
 
-1. You will need to logout from the Eufy App and registered a new account with a new email address. Here is [how to sign up for a eufySecurity account](https://support.eufylife.com/s/article/Sign-Up-A-eufySecurity-Account-1617358266861).
+> **Important Note:** 
+> - In the eufySecurity app version (v4.0 or above), there are two methods to share access: **Share Home** & **Share Device**.
+> - For certain devices, you can directly share the device from the product settings page.
+> - Ensure there are no spaces when entering the email address.
 
-2. Log back with the main account and invite the newly created account via the following step:
+## Step-by-Step Guide:
 
-    * **Share Home**: Side Menu> Share Management > Share Home> Invite > his/her Email address. 
-    * **Share Device**: Side Menu> Share Management > Share Device> Invite>Admin/Guest > Associated device > his/her Email address.
- 
-3. Make sur to give admin rights and not guest rights
+1. **Create a New Account**:
+   - Logout from your current Eufy App.
+   - Register a new account using a different email address. 
+   - [Here's how to sign up for a eufySecurity account](https://support.eufylife.com/s/article/Sign-Up-A-eufySecurity-Account-1617358266861).
 
-4. After you send the invitation, the account is ready to use (the plugin is configured to automatically accept invitation request).
- 
-**Note:**
+2. **Invite the New Account**:
+   - Login with your main account.
+   - To share access:
+     - **Share Home**: Go to Side Menu > Share Management > Share Home > Invite > Enter the new email address.
+     - **Share Device**: Go to Side Menu > Share Management > Share Device > Invite > Choose Admin/Guest > Select the associated device > Enter the new email address.
 
-1. At eufy's current stage it's only possible to add up to five shared accounts. Only the main account with devices set up has the right to share devices.
+3. **Assign Admin Rights**:
+   - Ensure you grant the new account admin rights, not guest rights.
 
-2. If the person you want to invite only receives the invitation email but no notification in his/her App, please email us and provide the following information: main account, shared account, and please make sure to turn off the 2FA for the shared account.
+4. **Accept the Invitation**:
+   - Once the invitation is sent, the new account is set up and ready. The plugin is designed to automatically accept invitation requests.
 
-3. If the invitation fails, please make sure the shared account is in the same login environment as your main account. You can find the main account's login environment and adjust the login environment of the shared account by tapping the three-lined button in the upper-left corner of the App' Device tab and going to Settings > Region. 
+## Additional Notes:
+
+- **Shared Account Limit**: Currently, Eufy only allows up to five shared accounts. Only the primary account with devices set up can share access.
+  
+- **Invitation Issues**: If the invited person only receives the invitation email but doesn't get a notification in the app, please contact Dufy support. Provide details of the main account, shared account, and ensure 2FA is turned off for the shared account.
+  
+- **Login Environment**: If the invitation doesn't work, ensure the shared account is in the same login environment as the main account. To check and adjust:
+  - Open the App.
+  - Tap the three-lined button in the upper-left corner of the 'Device' tab.
+  - Navigate to Settings > Region to view and adjust the login environment.
