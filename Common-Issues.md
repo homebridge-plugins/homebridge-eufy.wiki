@@ -3,7 +3,6 @@ We're sorry to hear that you have encountered issues with the plugin. Maybe some
 If not feel free to contact uns on [github](https://github.com/homebridge-eufy-security/plugin/issues/new/choose) or [discord](https://discord.gg/hZqqTfjzet)!
 
 ***
-
 ### Latest version
 
 Make sure to update to the latest version of the homebridge and the plugin
@@ -30,6 +29,39 @@ The common process to solve these issues is:
 - Add the Device (Bridge) again.
 
 
+Sure, you can add the following section to your existing documentation:
+
+---
+
+### `ERROR   Not connected can't continue!` and CAPTCHA or 2FA Required
+
+If you encounter an error message like the one below, you are likely facing a CAPTCHA or 2FA (Two-Factor Authentication) security check from Eufy.
+
+- CAPTCHA Required
+```
+Important Notice: CAPTCHA Required
+Your account seems to have triggered a security measure that requires CAPTCHA verification for the next 24 hours...
+```
+  
+- 2FA Requested
+```
+Attention: Two-Factor Authentication (2FA) Requested
+It appears that your account is currently under a temporary 24-hour flag for security reasons...
+```
+
+#### Troubleshooting Steps:
+
+- **Disable the Eufy Security plugin**
+- **Reboot Homebridge**
+- **Navigate to Eufy Security Plugin settings and click the refresh button**
+  - You should be prompted for Captcha and 2FA
+- **Devices should reappear**
+- **Click save**
+- **Enable the plugin again**
+- **Reboot Homebridge**
+
+For additional information on CAPTCHA and 2FA, refer to the dedicated GitHub wiki: 
+- [Create a dedicated admin account for Homebridge-Eufy-Security-Plugin](https://github.com/homebridge-eufy-security/plugin/wiki/Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin)
 
 ### No station with serial number
 If you get this kind of issue:
