@@ -12,10 +12,11 @@ Also this will save all log messages to the plugin storage path. The storage pat
 
 | log file | Description |
 |----------|-------------|
-| log-lib.log | All messages relating to the plugin. |
-| eufy-log.log | This file contains information about the `eufy-security-client` library. |
+| eufy-security.log | All messages relating to the plugin. |
+| eufy-lib.log | This file contains information about the `eufy-security-client` library. |
 | configui-server.log | This file contains information about the login process and the behaviuor of the config ui screen. |
 | configui-lib.log | This file contains information about the `eufy-security-client` library of the config ui screen. |
+| ffmpeg.log | All messages relating to the `ffmpeg` process used for stream. |
 
 _All log files be rotated daily. So if you see a `****.log.0` file that is the file from yesterday._
 
@@ -24,6 +25,8 @@ _All log files be rotated daily. So if you see a `****.log.0` file that is the f
 **Caution again**: Log files may contain sensitive data, like cloud snapshot urls, login tokens, and so on. After finishing debuging and the team was able to resolve your issue (or not 👎 ), we recommend to modify your password. We also encourage to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Verification-for-eufySecurity-App).
 
 After you have enabled the debug mode, restarted the plugin and reproduced your issue, you can download the logs via the configuration screen again. You'll find the 'Download' button under 'Plugin Settings'.
+
+<img width="740" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/c53fae7b-81bc-4c72-bc9f-eca026c4277a">
 
 _Notice:_ There is another debug mode for the individual ffmpeg processes. See [Streaming](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings.md#advanced-video-config-settings-explained) for mor detail.
 
