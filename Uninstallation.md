@@ -7,7 +7,8 @@ If you have already uninstalled the plugin and found remaining accessories in yo
 1. **Set the `disablePlugin` option to `true`. This setting can be found in the:**
 
 **Homebridge UI**
-![Advanced Settings](./img/advanced-settings.png)
+
+<img width="708" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/d77c6d8b-2b1b-413e-9203-f7b9aaf7ea78">
 
 or by editing your configuration file directly.
 
