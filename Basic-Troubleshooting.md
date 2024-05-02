@@ -4,11 +4,28 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 
 ## Enable Logging
 
-The first thing to do if you have trouble with the plugin, is to enable debug messages. This will tell the plugin to write a lot more data about the underlying processes into the homebridge log. You'll find the setting in 'Plugin Settings':<br>
+The first thing to do if you have trouble with the plugin, is to enable debug messages. This will tell the plugin to write a lot more data about the underlying processes into the homebridge log. You'll find the setting in 'Plugin Settings':
 
+1. Go to `Global Settings`
+![image](https://github.com/homebridge-eufy-security/plugin/assets/3996456/6c9dcb0e-bd7d-4c19-b242-4cf53bf7ca91)
+
+2. Scroll Down and click enable
 <img src="./img/enable-debug.png" width="600">
 
-Also this will save all log messages to the plugin storage path. The storage path is one of the first messages printed out by the plugin if you restart homebridge. There you will find:
+3. Reboot Homebridge
+
+4. Reproduce your issue
+
+5. Collect Logs
+
+<img width="740" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/c53fae7b-81bc-4c72-bc9f-eca026c4277a">
+
+
+**Caution**: The `eufy-security-client` library tends to write a *LOT* of data into the logs. If you stream regularly this can cummulate up to several hundred mb in minutes.
+
+**Caution again**: Log files may contain sensitive data, like cloud snapshot urls, login tokens, and so on. After finishing debuging and the team was able to resolve your issue (or not 👎 ), we recommend to modify your password. We also encourage to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Verification-for-eufySecurity-App).
+
+_Notice:_ There is another debug mode for the individual ffmpeg processes. See [Streaming](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings.md#advanced-video-config-settings-explained) for mor detail.
 
 | log file | Description |
 |----------|-------------|
@@ -19,16 +36,6 @@ Also this will save all log messages to the plugin storage path. The storage pat
 | ffmpeg.log | All messages relating to the `ffmpeg` process used for stream. |
 
 _All log files be rotated daily. So if you see a `****.log.0` file that is the file from yesterday._
-
-**Caution**: The `eufy-security-client` library tends to write a *LOT* of data into the logs. If you stream regularly this can cummulate up to several hundred mb in minutes.
-
-**Caution again**: Log files may contain sensitive data, like cloud snapshot urls, login tokens, and so on. After finishing debuging and the team was able to resolve your issue (or not 👎 ), we recommend to modify your password. We also encourage to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Verification-for-eufySecurity-App).
-
-After you have enabled the debug mode, restarted the plugin and reproduced your issue, you can download the logs via the configuration screen again. You'll find the 'Download' button under 'Plugin Settings'.
-
-<img width="740" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/c53fae7b-81bc-4c72-bc9f-eca026c4277a">
-
-_Notice:_ There is another debug mode for the individual ffmpeg processes. See [Streaming](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings.md#advanced-video-config-settings-explained) for mor detail.
 
 ## Reset / Clear
 
