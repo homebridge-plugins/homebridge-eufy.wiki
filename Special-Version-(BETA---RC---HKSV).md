@@ -14,12 +14,12 @@ Go to Plugin menu, then on the `homebridge-eufy-security` widget, click on 🔧.
 
 You can use the 'Install Previous Version' feature to install a beta version.
 
-![Advanced Settings](./img/advanced-settings.png)
+<img width="709" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/7303344f-891c-4b5f-9fb3-57c17ec4b4c9">
 
 This icon can be used to select a version of the plugin to install. The latest beta version is usually at the top of the list.
 
 
-![Version Settings](./img/versiontoinstall.png)
+<img width="655" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/4f8e9242-b0b5-4c94-b048-9157136e4581">
 
 
 ### Homebridge (Docker)
