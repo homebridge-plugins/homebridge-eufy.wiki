@@ -37,11 +37,11 @@ After installation of the plugin a configuration pop up will autoamtically appea
 
 You will be greeted with a login page. Please enter your eufy credentials for the [dedicated admin account](https://github.com/homebridge-eufy-security/plugin/wiki/Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin). It is important to choose the same country that you have set up in your eufy account!
 
-<img src="./img/login.png" width="600">
+<img width="454" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/966ba8b3-eee2-4842-9553-d93ae47abca7">
 
 If you have enabled 2FA the config ui will guide you through the process. After successfully logging in, you should see an overview of the eufy devices that are connected to your account.
 
-<img src="./img/device-overview.png" width="600">
+<img width="720" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/21c41d44-1eff-4484-bc32-0517b9215041">
 
 ## 2. Initial Configuration
 
@@ -50,7 +50,7 @@ The available settings for every device depend on the type of device. **Please t
 
 ### 2.1 Plugin Settings
 
-<img src="./img/plugin-settings.png" width="400">
+<img width="766" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/2ce1dc49-90a9-45c0-a025-3f5abb68f55c">
 
 Here you can change some settings reagarding the overall behaviour of the plugin.<br>
 Also you can download log files if you have trouble with the plugin, or you can remove all associated files from the homebridge storage path. See [Reset/Clear](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting#reset--clear) for more information.
