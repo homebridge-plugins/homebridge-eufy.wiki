@@ -8,7 +8,7 @@ If you have already uninstalled the plugin and found remaining accessories in yo
 
 **Homebridge UI**
 
-<img width="708" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/d77c6d8b-2b1b-413e-9203-f7b9aaf7ea78">
+<img width="703" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/407c35bf-7e32-4925-80a1-dbbb83866f4b">
 
 or by editing your configuration file directly.
 
@@ -21,4 +21,5 @@ Once the system has restarted, you should find that the accessories no longer ap
 Use the 'Uninstall' option in the Homebridge UI to remove the plugin. This setting can be found in the:**
 
 **Homebridge UI**
-![Advanced Settings](./img/advanced-settings.png)
+
+<img width="702" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/296f8c74-2d65-404b-b924-16c692457d11">
