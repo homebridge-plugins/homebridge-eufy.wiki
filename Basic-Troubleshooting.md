@@ -9,7 +9,7 @@ The first thing to do if you have trouble with the plugin, is to enable debug me
 1. Go to `Global Settings`
 ![image](https://github.com/homebridge-eufy-security/plugin/assets/3996456/6c9dcb0e-bd7d-4c19-b242-4cf53bf7ca91)
 
-2. Scroll Down and click enable
+2. Scroll Down and enable DEBUG MODE
 <img src="./img/enable-debug.png" width="600">
 
 3. Reboot Homebridge
