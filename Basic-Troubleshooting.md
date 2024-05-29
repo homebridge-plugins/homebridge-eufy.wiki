@@ -26,7 +26,7 @@ The first thing to do if you have trouble with the plugin, is to enable debug me
 
 **Caution again**: Log files may contain sensitive data, like cloud snapshot urls, login tokens, and so on. After finishing debuging and the team was able to resolve your issue (or not 👎 ), we recommend to modify your password. We also encourage to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Verification-for-eufySecurity-App).
 
-_Notice:_ There is another debug mode for the individual ffmpeg processes. See [Streaming](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings.md#advanced-video-config-settings-explained) for mor detail.
+_Notice:_ There is another debug mode for the individual ffmpeg processes. See [Streaming](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings#advanced-video-config-settings-explained) for mor detail.
 
 | log file | Description |
 |----------|-------------|
