@@ -6,19 +6,20 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 
 The first thing to do if you have trouble with the plugin, is to enable debug messages. This will tell the plugin to write a lot more data about the underlying processes into the homebridge log. You'll find the setting in 'Plugin Settings':
 
-1. Go to `Global Settings`
-![image](https://github.com/homebridge-eufy-security/plugin/assets/3996456/6c9dcb0e-bd7d-4c19-b242-4cf53bf7ca91)
+1. Go to `Having a bug?`
+<img width="746" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/5eb2bfa1-8f92-4e3e-b32f-793f9d6ebfba">
 
-2. Scroll Down and enable DEBUG MODE
-<img src="./img/enable-debug.png" width="600">
+2. Read carefully the notice and `proceed`
 
-3. Reboot Homebridge
+3. Enable DEBUG MODE
+<img width="727" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/80b484af-b051-4913-ad27-9aa25cd7af55">
 
-4. Reproduce your issue
+4. Reboot Homebridge
 
-5. Collect Logs
+5. Reproduce your issue
 
-<img width="740" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/c53fae7b-81bc-4c72-bc9f-eca026c4277a">
+6. Collect Logs
+<img width="727" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/dd7a5932-4d0c-42df-9388-148671e69829">
 
 
 **Caution**: The `eufy-security-client` library tends to write a *LOT* of data into the logs. If you stream regularly this can cummulate up to several hundred mb in minutes.
@@ -29,11 +30,11 @@ _Notice:_ There is another debug mode for the individual ffmpeg processes. See [
 
 | log file | Description |
 |----------|-------------|
-| eufy-security.log | All messages relating to the plugin. |
-| eufy-lib.log | This file contains information about the `eufy-security-client` library. |
+| plugin-security.log | All messages relating to the plugin. |
+| plugin-lib.log | This file contains information about the `eufy-security-client` library. |
+| plugin-ffmpeg.log | All messages relating to the `ffmpeg` process used for stream. |
 | configui-server.log | This file contains information about the login process and the behaviuor of the config ui screen. |
 | configui-lib.log | This file contains information about the `eufy-security-client` library of the config ui screen. |
-| ffmpeg.log | All messages relating to the `ffmpeg` process used for stream. |
 
 _All log files be rotated daily. So if you see a `****.log.0` file that is the file from yesterday._
 
@@ -41,7 +42,8 @@ _All log files be rotated daily. So if you see a `****.log.0` file that is the f
 
 Apart from log files the plugin stores some additional information like login tokens in its storage path. If you need to remove everything in this directory, you can use the button in the 'Plugin Settings'.
 
-<img src="./img/reset-plugin.png" width="700">
+<img width="729" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/9e48eed6-e05f-46e3-b397-bf1aaf69ed2c">
+
 
 ## Sharing your Eufy Security Devices
 
@@ -53,6 +55,3 @@ We'll provide you the email address that we're using for test by chat or within 
 
 - Doc: [Share Your eufySecurity Devices With Your Family](https://support.eufylife.com/s/article/Share-Your-eufySecurity-Devices-With-Your-Family)
 - Video: [Share Your eufySecurity Devices With Your Family](https://www.youtube.com/watch?v=9hud3LBu6JM)
-
-## One more thing
-Lastly, here is the [Homebridge Basic Troubleshooting](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting/) which could help you aswell.
