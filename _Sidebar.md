@@ -11,6 +11,7 @@
 * [HomeKit Secure Video](https://github.com/homebridge-eufy-security/plugin/wiki/HomeKit-Secure-Video)
 
 #### Help
+* [Node.js Compatibility with Eufy Security Plugin](https://github.com/homebridge-eufy-security/plugin/wiki/Node.js-Compatibility-with-Eufy-Security-Plugin)
 * [Basic Troubleshooting](https://github.com/homebridge-eufy-security/plugin/wiki/Basic-Troubleshooting)
 * [Common Issues](https://github.com/homebridge-eufy-security/plugin/wiki/Common-Issues)
 * [Support Request](https://github.com/homebridge-eufy-security/plugin/issues/new/choose)
