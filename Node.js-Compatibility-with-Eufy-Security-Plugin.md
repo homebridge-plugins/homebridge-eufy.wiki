@@ -1,4 +1,17 @@
 ## Summary
+
+The core issue stems from **Eufy's use of deprecated cryptographic protocols** in their device firmware and P2P implementation, not from the Homebridge plugin or underlying client libraries. Here's the technical breakdown:
+
+---
+
+### Cryptographic Protocol Limitations
+**Eufy's Implementation** | **Modern Standards**  
+---|---  
+RSA_PKCS1_PKCS1_PADDING (v1.5) | RSA-OAEP (PKCS#1 v2.2)  
+AES-ECB mode | AES-GCM/AES-CBC with HMAC  
+Static key derivation from serial numbers | Ephemeral keys with Perfect Forward Secrecy  
+
+
 Starting from Node.js versions `18.19.1`, `20.11.1`, and `21.6.2`, the removal of `RSA_PKCS1_PADDING` support breaks Eufy Security's livestream/P2P functionality. This document explains the technical details and solutions.
 
 ---
