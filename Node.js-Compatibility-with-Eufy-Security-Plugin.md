@@ -30,8 +30,10 @@ Starting from Node.js versions `18.19.1`, `20.11.1`, and `21.6.2`, the removal o
 |-----------------|:-------------------:|----------------------------------------|
 | ≤20.11.0        | ✅ Full             | Recommended stable version             |
 | 20.11.1-20.x    | ❌ Broken           | Security patches break PKCS1 padding   |
-| 21.x            | ⚠️ Partial          | Requires `--security-revert` flag      |
+| 21.x            | ⚠️ Partial*         | Requires `--security-revert` flag      |
 | 22.x+           | ❌ Broken           | Permanent removal of PKCS1 support     |
+
+\* Requires `NODE_OPTIONS=--security-revert=CVE-2023-46809`
 
 ---
 
