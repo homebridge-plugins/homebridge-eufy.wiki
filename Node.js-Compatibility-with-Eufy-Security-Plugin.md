@@ -1,109 +1,128 @@
-## Summary
-
-The core issue stems from **Eufy's use of deprecated cryptographic protocols** in their device firmware and P2P implementation, not from the Homebridge plugin or underlying client libraries. Here's the technical breakdown:
+> **Last updated:** February 2026 — Node.js 24.5.0+ restores PKCS1 padding support ✅
 
 ---
 
-### Cryptographic Protocol Limitations
-**Eufy's Implementation** | **Modern Standards**  
----|---  
-RSA_PKCS1_PKCS1_PADDING (v1.5) | RSA-OAEP (PKCS#1 v2.2)  
-AES-ECB mode | AES-GCM/AES-CBC with HMAC  
-Static key derivation from serial numbers | Ephemeral keys with Perfect Forward Secrecy  
+## Executive Summary
 
+Eufy Security devices use a legacy cryptographic protocol (`RSA_PKCS1_PADDING`) for livestream/P2P communication. Several Node.js LTS versions removed support for this protocol as part of an OpenSSL security fix ([CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809)), **breaking streaming only** — all other plugin features continue to work normally.
 
-Starting from Node.js versions `18.19.1`, `20.11.1`, and `21.6.2`, the removal of `RSA_PKCS1_PADDING` support breaks Eufy Security's livestream/P2P functionality. This document explains the technical details and solutions.
+**Node.js 24.5.0+** restores compatibility by re-enabling PKCS1 padding with implicit rejection (a safe implementation). Users now have two recommended paths: stay on **20.11.0** for proven stability, or upgrade to **≥ 24.5.0** for the latest features with full streaming support.
 
 ---
 
-## Core Issue
-| Aspect                | Details                                                                 |
-|-----------------------|-------------------------------------------------------------------------|
-| **Affected Versions** | Node.js ≥18.19.1, ≥20.11.1, ≥21.6.2, and **all v22+**                  |
-| **Root Cause**        | `RSA_PKCS1_PADDING` removed from OpenSSL implementations               |
-| **Impact**            | Livestream decryption failures, P2P command timeouts                   |
+## Compatibility Matrix (LTS versions)
+
+| Node.js LTS | Versions | Streaming | Recommendation |
+|---|---|---|---|
+| **v18** | ≤ 18.19.0 | ✅ Works | End of life — migrate to v20 or v24 |
+| **v18** | ≥ 18.19.1 | ❌ Broken | Downgrade to 18.19.0 or switch to 20.11.0 |
+| **v20** | ≤ 20.11.0 | ✅ Works | **Recommended stable version** |
+| **v20** | ≥ 20.11.1 | ❌ Broken | Downgrade to 20.11.0 |
+| **v22** | All | ❌ Broken | Switch to 20.11.0 or upgrade to 24.5.0+ |
+| **v24** | < 24.5.0 | ❌ Broken | Upgrade to 24.5.0+ |
+| **v24** | ≥ 24.5.0 | ✅ Works | **Recommended for latest features** 🎉 |
+
+> **Only streaming is affected.** Motion detection, sensors, locks, doorbell notifications, arming/disarming, and device status all work on any Node.js version.
 
 ---
 
-## Compatibility Matrix
-| Node.js Version | Eufy Plugin Support | Notes                                   |
-|-----------------|:-------------------:|----------------------------------------|
-| ≤20.11.0        | ✅ Full             | Recommended stable version             |
-| 20.11.1-20.x    | ❌ Broken           | Security patches break PKCS1 padding   |
-| 21.x            | ⚠️ Partial*         | Requires `--security-revert` flag      |
-| 22.x+           | ❌ Broken           | Permanent removal of PKCS1 support     |
+## What's the problem?
 
-\* Requires `NODE_OPTIONS=--security-revert=CVE-2023-46809`
+Eufy Security devices use **RSA PKCS#1 v1.5 padding** (`RSA_PKCS1_PADDING`) for encrypting P2P livestream communication. This is a legacy cryptographic standard.
+
+Starting with certain Node.js patch releases, OpenSSL security updates **removed support for `RSA_PKCS1_PADDING`** as part of a fix for [CVE-2023-46809](https://nvd.nist.gov/vuln/detail/CVE-2023-46809). Since Eufy's device firmware relies on this padding scheme, the plugin can no longer decrypt livestream data on affected Node.js versions.
+
+### Key points
+
+- **The root cause is in Eufy's device firmware**, not in the plugin or the eufy-security-client library.
+- The firmware uses deprecated cryptographic protocols that cannot be updated by plugin maintainers.
+- **Node.js 24.5.0** (released 2025) **re-enables PKCS1 padding** with implicit rejection support via OpenSSL updates, restoring compatibility.
+
+### Affected vs. Unaffected Protocols
+
+| What Eufy uses (legacy) | Modern alternative |
+|---|---|
+| RSA_PKCS1_PADDING (v1.5) | RSA-OAEP (PKCS#1 v2.2) |
+| AES-ECB mode | AES-GCM / AES-CBC with HMAC |
+| Static key derivation from serial numbers | Ephemeral keys with Perfect Forward Secrecy |
 
 ---
 
 ## Solutions
 
-### 1. Downgrade Node.js (Recommended)
+### Option 1: Use Node.js 20.11.0 (Recommended for stability)
+
+This is the most reliable option for users who need streaming.
+
 ```bash
 # For Homebridge users
 sudo hb-service update-node 20.11.0
-
-# Docker-compose example
-version: '3'
-services:
-  homebridge:
-    image: oznu/homebridge:node20.11.0
 ```
 
-### 2. Security Revert Flag (Node 18-21 Only)
+### Option 2: Upgrade to Node.js ≥ 24.5.0 (Recommended for latest features)
+
+Node.js 24.5.0+ restores PKCS1 padding support through updated OpenSSL. This is the forward-looking solution.
+
 ```bash
-NODE_OPTIONS=--security-revert=CVE-2023-46809 homebridge
+# For Homebridge users
+sudo hb-service update-node 24.5.0
 ```
-
-### 3. OpenSSL 3.2 Considerations
-While OpenSSL 3.2 adds implicit rejection support:
-- Node.js v22+ remains incompatible due to hard-coded restrictions
-- Linux distributions must patch both OpenSSL **and** Node.js
 
 ---
 
-## Verification Steps
-1. Check Node.js version:
-   ```bash
-   node -v
-   ```
-2. Confirm OpenSSL implementation:
-   ```bash
-   openssl version
-   ```
-3. Monitor plugin logs for:
-   ```
-   [EufySecurity] ERROR: RSA_PKCS1_PADDING is no longer supported
-   ```
+## How to verify your setup
+
+### 1. Check your Node.js version
+
+```bash
+node -v
+```
+
+### 2. Check OpenSSL version
+
+```bash
+node -e "console.log(process.versions.openssl)"
+```
+
+### 3. Check for errors in plugin logs
+
+Look for messages like:
+
+```
+[EufySecurity] ERROR: RSA_PKCS1_PADDING is no longer supported
+```
+
+or P2P connection timeouts during livestream attempts.
+
+### 4. Test streaming
+
+After switching Node.js versions, restart Homebridge and attempt a livestream from the Home app to confirm it works.
 
 ---
 
-## Frequently Asked Questions
+## FAQ
 
-### Why does it work on macOS?
-macOS retains legacy OpenSSL 1.1.x libraries at:
-```
-/usr/lib/libcrypto.35.dylib
-/usr/lib/libssl.35.dylib
-```
-These enable backward compatibility even in Node.js v22.
+### Why does streaming still work on macOS with newer Node.js?
 
-### When will this be fixed?
-- **Short-term**: Plugin maintainers are working on OAEP padding migration
-- **Long-term**: Requires coordination between Node.js/OpenSSL maintainers
+macOS ships with legacy OpenSSL 1.1.x libraries at `/usr/lib/libcrypto.35.dylib` and `/usr/lib/libssl.35.dylib`. These retain backward compatibility for PKCS1 padding even when Node.js bundles a newer OpenSSL. This is platform-specific and does not apply to Linux.
 
-Track progress in:
-- [Eufy Security Client #487](https://github.com/bropat/eufy-security-client/issues/487)
-- [Node.js #55628](https://github.com/nodejs/node/issues/55628)
-- [homebridge-eufy-security #548](https://github.com/homebridge-eufy-security/plugin/issues/548)
+### Does this affect all plugin features?
 
----
+**No.** Only livestream and P2P streaming features are affected. Everything else — motion detection, entry sensors, locks, doorbell notifications, arming/disarming, device status — works normally on any Node.js version.
 
-## Performance Considerations
-| Metric         | Node 20.11.0 | Node 22.x | Improvement |
-|----------------|--------------|-----------|-------------|
-| Memory Usage   | 512MB        | 298MB     | +42%        |
-| Stream Latency | 1200ms       | 890ms     | +26%        |
+### What changed in Node.js 24.5.0?
 
-*Benchmarks using Eufy Doorbell 2K Pro*
+Node.js 24.5.0 ships with an updated OpenSSL that re-enables `RSA_PKCS1_PADDING` with **implicit rejection** (a safe way to support the legacy padding without reintroducing the original vulnerability). This restores full compatibility with Eufy's P2P protocol.
+
+### Will this be permanently fixed?
+
+A permanent fix requires Eufy to update their device firmware to use modern cryptographic protocols (RSA-OAEP). This is outside the control of plugin maintainers. In the meantime:
+
+- **Short-term:** Use Node.js 20.11.0 or ≥ 24.5.0
+- **Long-term:** Requires action from Eufy/Anker
+
+### Where can I track progress?
+
+- [eufy-security-client #487](https://github.com/bropat/eufy-security-client/issues/487) — Client library tracking
+- [Node.js #55628](https://github.com/nodejs/node/issues/55628) — Node.js discussion
+- [homebridge-eufy-security #548](https://github.com/homebridge-eufy-security/plugin/issues/548) — Plugin tracking
