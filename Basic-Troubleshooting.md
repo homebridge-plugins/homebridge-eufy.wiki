@@ -7,7 +7,8 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 The first thing to do if you have trouble with the plugin, is to enable debug messages. This will tell the plugin to write a lot more data about the underlying processes into the homebridge log. You'll find the setting in 'Plugin Settings':
 
 1. Go to `Having a bug?`
-<img width="746" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/5eb2bfa1-8f92-4e3e-b32f-793f9d6ebfba">
+<img width="746" alt="Diagnostics Menu" src="https://github.com/user-attachments/assets/9c418f53-90dc-47da-b07a-07bc77a8db57" />
+
 
 2. Read carefully the notice and `proceed`
 
