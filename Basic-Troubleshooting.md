@@ -1,6 +1,4 @@
-There does not yet exist a way to do systematic troubleshooting. However, we encourage you to isolate your issues into the smallest parts possible and come up with a way to test each issue. 
-
-For example, if you have permissions trouble or errors installing npm, solve that problem first by using any error messages to search for solutions. Once that problem is solved, move onto the next problem.
+If you're having trouble with the plugin, this page will help you gather the information needed to diagnose the issue. Start by enabling debug logging, then isolate each problem one at a time — solve the first error before moving onto the next.
 
 ## Enable Logging
 
@@ -13,42 +11,42 @@ The first thing to do if you have trouble with the plugin, is to enable debug me
 2. Read carefully the notice and `proceed`
 
 3. Enable DEBUG MODE
-<img width="727" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/80b484af-b051-4913-ad27-9aa25cd7af55">
+<img width="727" alt="image" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/80b484af-b051-4913-ad27-9aa25cd7af55">
 
 4. Reboot Homebridge
 
 5. Reproduce your issue
 
 6. Collect Logs
-<img width="727" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/dd7a5932-4d0c-42df-9388-148671e69829">
+<img width="727" alt="image" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/dd7a5932-4d0c-42df-9388-148671e69829">
 
 
-**Caution**: The `eufy-security-client` library tends to write a *LOT* of data into the logs. If you stream regularly this can cummulate up to several hundred mb in minutes.
+**Caution**: The `eufy-security-client` library tends to write a *LOT* of data into the logs. If you stream regularly this can accumulate up to several hundred mb in minutes.
 
-**Caution again**: Log files may contain sensitive data, like cloud snapshot urls, login tokens, and so on. After finishing debuging and the team was able to resolve your issue (or not 👎 ), we recommend to modify your password. We also encourage to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Verification-for-eufySecurity-App).
+**Caution again**: Log files may contain sensitive data, like cloud snapshot urls, login tokens, and so on. After finishing debugging and the team was able to resolve your issue (or not 👎 ), we recommend to modify your password. We also encourage to [enable 2FA](https://support.eufylife.com/s/article/Two-Step-Verification-for-eufySecurity-App).
 
-_Notice:_ There is another debug mode for the individual ffmpeg processes. See [Streaming](https://github.com/homebridge-eufy-security/plugin/wiki/Streaming-Settings#advanced-video-config-settings-explained) for mor detail.
+_Notice:_ There is another debug mode for the individual ffmpeg processes. See [Streaming](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Streaming-Settings#advanced-video-config-settings-explained) for more detail.
 
 | log file | Description |
 |----------|-------------|
 | plugin-security.log | All messages relating to the plugin. |
 | plugin-lib.log | This file contains information about the `eufy-security-client` library. |
 | plugin-ffmpeg.log | All messages relating to the `ffmpeg` process used for stream. |
-| configui-server.log | This file contains information about the login process and the behaviuor of the config ui screen. |
+| configui-server.log | This file contains information about the login process and the behaviour of the config ui screen. |
 | configui-lib.log | This file contains information about the `eufy-security-client` library of the config ui screen. |
 
-_All log files be rotated daily. So if you see a `****.log.0` file that is the file from yesterday._
+_All log files are rotated daily. So if you see a `****.log.0` file that is the file from yesterday._
 
 ## Reset / Clear
 
 Apart from log files the plugin stores some additional information like login tokens in its storage path. If you need to remove everything in this directory, you can use the button in the 'Plugin Settings'.
 
-<img width="729" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/9e48eed6-e05f-46e3-b397-bf1aaf69ed2c">
+<img width="729" alt="image" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/9e48eed6-e05f-46e3-b397-bf1aaf69ed2c">
 
 
 ## Sharing your Eufy Security Devices
 
-Becareful to whom you provide shared access to your camera. We know it's can be really sensitive matter for you and us (we do have cameras aswell). Sometimes, even with all the effort we're doing, we'll ask you if you would like to share access with us. In addition to that request we'll ask you to chat with us on [discord](https://discord.gg/hZqqTfjzet) so before doing any test, we'll make you aware. 
+Be careful to whom you provide shared access to your camera. We know it can be a really sensitive matter for you and us (we do have cameras as well). Sometimes, even with all the effort we're doing, we'll ask you if you would like to share access with us. In addition to that request we'll ask you to chat with us on [discord](https://discord.gg/hZqqTfjzet) so before doing any test, we'll make you aware. 
 
 We'll provide you the email address that we're using for test by chat or within the issue. Shared access should be provided only for time being of troubleshooting and should last no longer than 2-3 hours.
 

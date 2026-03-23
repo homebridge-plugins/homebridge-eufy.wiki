@@ -1,4 +1,4 @@
-Depending on your setup, Homebridge may or may not automatically remove the plugin's accessories from the cache when you uninstall the plugin. This plugin contains a useful configuration option to remove all your Govee accessories from the cache.
+Depending on your setup, Homebridge may or may not automatically remove the plugin's accessories from the cache when you uninstall the plugin. This plugin contains a useful configuration option to remove all your Eufy Security accessories from the cache.
 
 These steps need to be completed before uninstalling the plugin.
 

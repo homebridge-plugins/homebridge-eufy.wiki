@@ -30,7 +30,7 @@ Using the same account for both the Eufy App and the Eufy Security Plugin can so
 
 - **Shared Account Limit**: Currently, Eufy only allows up to five shared accounts. Only the primary account with devices set up can share access.
   
-- **Invitation Issues**: If the invited person only receives the invitation email but doesn't get a notification in the app, please contact Dufy support. Provide details of the main account, shared account, and ensure 2FA is turned off for the shared account.
+- **Invitation Issues**: If the invited person only receives the invitation email but doesn't get a notification in the app, please contact Eufy support. Provide details of the main account, shared account, and ensure 2FA is turned off for the shared account.
   
 - **Login Environment**: If the invitation doesn't work, ensure the shared account is in the same login environment as the main account. To check and adjust:
   - Open the App.

@@ -125,4 +125,4 @@ A permanent fix requires Eufy to update their device firmware to use modern cryp
 
 - [eufy-security-client #487](https://github.com/bropat/eufy-security-client/issues/487) — Client library tracking
 - [Node.js #55628](https://github.com/nodejs/node/issues/55628) — Node.js discussion
-- [homebridge-eufy-security #548](https://github.com/homebridge-eufy-security/plugin/issues/548) — Plugin tracking
+- [homebridge-eufy-security #548](https://github.com/homebridge-plugins/homebridge-eufy-security/issues/548) — Plugin tracking

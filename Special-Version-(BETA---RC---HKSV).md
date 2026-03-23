@@ -2,11 +2,11 @@ If you're feeling brave, we also have a beta or release candidate version, often
 
 There is no need to uninstall your current version of the plugin for any of these platforms.
 
-The current HKSV version of the plugin is:  [![npm](https://img.shields.io/npm/v/homebridge-eufy-security/hksv?label=hksv)](https://github.com/homebridge-eufy-security/plugin/wiki/Special-Version-(BETA---RC---HKSV))
+The current HKSV version of the plugin is:  [![npm](https://img.shields.io/npm/v/@homebridge-plugins%2Fhomebridge-eufy-security/hksv?label=hksv)](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Special-Version-(BETA---RC---HKSV))
 
-The current beta version of the plugin is:  [![npm](https://img.shields.io/npm/v/homebridge-eufy-security/beta?label=beta)](https://github.com/homebridge-eufy-security/plugin/wiki/Special-Version-(BETA---RC---HKSV))
+The current beta version of the plugin is:  [![npm](https://img.shields.io/npm/v/@homebridge-plugins%2Fhomebridge-eufy-security/beta?label=beta)](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Special-Version-(BETA---RC---HKSV))
 
-The current release candidate version of the plugin is:  [![npm](https://img.shields.io/npm/v/homebridge-eufy-security/rc?label=rc)](https://github.com/homebridge-eufy-security/plugin/wiki/Special-Version-(BETA---RC---HKSV))
+The current release candidate version of the plugin is:  [![npm](https://img.shields.io/npm/v/@homebridge-plugins%2Fhomebridge-eufy-security/rc?label=rc)](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Special-Version-(BETA---RC---HKSV))
 
 
 ### Homebridge (UI)
@@ -14,12 +14,12 @@ Go to Plugin menu, then on the `homebridge-eufy-security` widget, click on 🔧.
 
 You can use the 'Install Previous Version' feature to install a beta version.
 
-<img width="709" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/7303344f-891c-4b5f-9fb3-57c17ec4b4c9">
+<img width="709" alt="image" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/7303344f-891c-4b5f-9fb3-57c17ec4b4c9">
 
 This icon can be used to select a version of the plugin to install. The latest beta version is usually at the top of the list.
 
 
-<img width="655" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/4f8e9242-b0b5-4c94-b048-9157136e4581">
+<img width="655" alt="image" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/4f8e9242-b0b5-4c94-b048-9157136e4581">
 
 
 ### Homebridge (Docker)
@@ -28,15 +28,15 @@ If Homebridge is installed using Docker use the following commands.
 
 To install the beta version:
 
-    docker exec <container-name> npm install homebridge-eufy-security@beta
+    docker exec <container-name> npm install @homebridge-plugins/homebridge-eufy-security@beta
 
 To install the release candidate version:
 
-    docker exec <container-name> npm install homebridge-eufy-security@rc
+    docker exec <container-name> npm install @homebridge-plugins/homebridge-eufy-security@rc
 
 To revert back to the latest stable version:
 
-    docker exec <container-name> npm install homebridge-eufy-security@latest
+    docker exec <container-name> npm install @homebridge-plugins/homebridge-eufy-security@latest
 
 ### Homebridge (CLI)
 
@@ -44,19 +44,19 @@ These commands will only work if you are using a platform which installs plugins
 
 To install the beta, run the following command in your Homebridge terminal.
 
-    sudo npm install homebridge-eufy-security@beta -g
+    sudo npm install @homebridge-plugins/homebridge-eufy-security@beta -g
 
 or if you wish specific version of a beta
 
-    sudo npm install homebridge-eufy-security@1.1.1-beta.39 -g
+    sudo npm install @homebridge-plugins/homebridge-eufy-security@1.1.1-beta.39 -g
 
 To install the release candidate, run the following command in your Homebridge terminal.
 
-    sudo npm install homebridge-eufy-security@rc -g
+    sudo npm install @homebridge-plugins/homebridge-eufy-security@rc -g
 
 To revert back to the stable version, run the following command in your Homebridge terminal.
 
-    sudo npm install homebridge-eufy-security@latest -g
+    sudo npm install @homebridge-plugins/homebridge-eufy-security@latest -g
 
 You will need to restart Homebridge each time you change the version of the plugin.
 
@@ -74,7 +74,7 @@ export PATH="/opt/homebridge/bin:$PATH"
 ```
 Then
 ```
-git clone https://github.com/homebridge-eufy-security/plugin.git homebridge-eufy-security
+git clone https://github.com/homebridge-plugins/homebridge-eufy-security.git homebridge-eufy-security
 cd homebridge-eufy-security
 npm install
 npm run build
@@ -86,7 +86,7 @@ Add submodule and Fetch Dev branch
 ```
 git submodule add -b develop https://github.com/bropat/eufy-security-client.git eufy-security-client
 ```
-Compil
+Compile
 ```
 cd eufy-security-client/
 npm install
@@ -113,9 +113,9 @@ The current beta introduces HomeKit Secure Video. This feature is very experimen
 
 There will be a dedicated wiki article for [HomeKit Secure Video](./HomeKit-Secure-Video).
 
-There is also an ongoing community discussion, which might help you getting started: [Thread](https://github.com/homebridge-eufy-security/plugin/discussions/144)
+There is also an ongoing community discussion, which might help you getting started: [Thread](https://github.com/homebridge-plugins/homebridge-eufy-security/discussions/144)
 
-Also have a look at the original [issue](https://github.com/homebridge-eufy-security/plugin/issues/6).
+Also have a look at the original [issue](https://github.com/homebridge-plugins/homebridge-eufy-security/issues/6).
 
 ## Experimental Mode
 
