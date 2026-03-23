@@ -101,7 +101,8 @@ This plugin depends on the [eufy-security-client](https://github.com/bropat/eufy
 
 Supported devices list: [eufy-security-client Supported Devices](https://bropat.github.io/eufy-security-client/#/supported_devices)
 
-## 7. Manual Configuration
+<details>
+<summary><strong>7. Manual Configuration</strong> (advanced)</summary>
 
 _**If 2FA is enabled or there is a CAPTCHA request during login, you must use the Homebridge UI configuration screen. Manual JSON config cannot handle 2FA/CAPTCHA.**_
 
@@ -165,6 +166,8 @@ _**If 2FA is enabled or there is a CAPTCHA request during login, you must use th
     "CameraMaxLivestreamDuration": 30
 }
 ```
+
+</details>
 
 ## 8. Restart
 
