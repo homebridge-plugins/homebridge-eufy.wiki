@@ -92,7 +92,7 @@ For streaming settings, see [Streaming](https://github.com/homebridge-plugins/ho
 Although the plugin handles a lot of functionality, some settings can only be configured in the official Eufy app:
 
 - **Stream quality**: The input stream quality affects what the plugin receives for encoding. See [Streaming](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Streaming-Settings).
-- **Push notifications**: Required for real-time device updates (motion events, sensor status). See [Common Issues](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Common-Issues#devices-get-no-updates).
+- **Push notifications**: Required for real-time device updates (motion events, sensor status). See [Common Issues](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Common-Issues#devices-get-no-updates-motion-events-sensor-status).
 - **Motion detection sensitivity and zones**
 
 ## 6. Supported Devices
@@ -125,7 +125,7 @@ _**If 2FA is enabled or there is a CAPTCHA request during login, you must use th
 |---|---|---|---|
 | `pollingIntervalMinutes` | number | `10` | How often (in minutes) the plugin refreshes device data from the eufy cloud. Normal updates come through push notifications. |
 | `CameraMaxLivestreamDuration` | number | `30` | How long (in seconds) before a livestream is automatically ended. |
-| `enableDetailedLogging` | boolean | `false` | Enable debug messages in the log output. See [Troubleshooting](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Basic-Troubleshooting#enable-debug-logging). |
+| `enableDetailedLogging` | boolean | `false` | Enable debug messages in the log output. See [Troubleshooting](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Basic-Troubleshooting#step-2-enable-debug-logging). |
 | `ignoreStations` | array | `[]` | Serial numbers of stations to exclude from HomeKit. |
 | `ignoreDevices` | array | `[]` | Serial numbers of devices to exclude from HomeKit. |
 | `hkHome` | number | `1` | HomeKit Home mode → Eufy guard mode mapping. |

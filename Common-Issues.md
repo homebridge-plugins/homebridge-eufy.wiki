@@ -68,7 +68,7 @@ If one step fixes it, re-enable features one by one to isolate the cause.
 
 ### Livestreams abort after ~30 seconds
 
-The `CameraMaxLivestreamDuration` setting in Plugin Settings controls how long a livestream stays alive. Increase this value. See [Configuration](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Installation-and-Configuration#optional-settings).
+The `CameraMaxLivestreamDuration` setting in Plugin Settings controls how long a livestream stays alive. Increase this value. See [Configuration](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Installation-and-Configuration#4-configuration).
 
 ### "Local livestream didn't start in time"
 

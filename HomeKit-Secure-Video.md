@@ -23,7 +23,7 @@ Before enabling HKSV, make sure you meet these requirements:
 - **Stream configuration matters**: Apple's servers are strict about the stream parameters. If no timeline appears in the Home app, the recording may have been discarded due to incompatible encoding settings. You may need to adjust the [Advanced Video Config](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Streaming-Settings#advanced-video-config-settings-explained).
 - **Battery-powered devices**: HKSV causes significantly higher battery drain, since the camera needs to stream video for recording on every motion event.
 - **RTSP and HKSV**: There are known issues when using RTSP streaming together with HKSV. If you experience problems, try switching to Local Livestream (P2P) mode.
-- **Motion detection**: Make sure push notifications are enabled for your device in the Eufy app. The plugin relies on push notifications to detect motion events and trigger recordings. See [Devices get no updates](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Common-Issues#devices-get-no-updates-motion-events-sensors-do-not-show-their-correct-status).
+- **Motion detection**: Make sure push notifications are enabled for your device in the Eufy app. The plugin relies on push notifications to detect motion events and trigger recordings. See [Devices get no updates](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Common-Issues#devices-get-no-updates-motion-events-sensor-status).
 
 ## Troubleshooting
 
