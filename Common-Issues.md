@@ -187,24 +187,7 @@ Certain Node.js versions break livestream/P2P streaming due to a removed cryptog
 
 ### HOOBS
 
-HOOBS is **not officially supported**. Some users have made it work with manual JSON configuration. The HOOBS UI does not support the plugin's wizard onboarding or 2FA.
-
-If you must use HOOBS, configure manually:
-
-```json
-{
-    "platforms": [
-        {
-            "platform": "EufySecurity",
-            "username": "your-email@example.com",
-            "password": "your-password",
-            "country": "US"
-        }
-    ]
-}
-```
-
-See [Manual Configuration](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Installation-and-Configuration#7-manual-configuration) for details.
+HOOBS is **not supported**. We do not provide assistance for HOOBS setups.
 
 ---
 
