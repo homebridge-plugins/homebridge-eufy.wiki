@@ -1,128 +1,218 @@
-We're sorry to hear that you have encountered issues with the plugin. Maybe some of these guides can help you resolve this.
+# Common Issues
 
-If not feel free to contact us on [github](https://github.com/homebridge-plugins/homebridge-eufy-security/issues/new/choose) or [discord](https://discord.gg/hZqqTfjzet)!
+Check if your issue is listed below. If not, see [Troubleshooting](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Basic-Troubleshooting) for diagnostic steps.
 
-***
-### Latest version
+---
 
-Make sure to update to the latest version of the homebridge and the plugin
+## Login and Authentication
 
-### Update issues
+### CAPTCHA or 2FA — `ERROR Not connected can't continue!`
 
-**Please make sure that you have the newest `npm` version on your system. If you have error messages related to npm, try googling the specific error first.**
+If you see one of these messages:
 
-Sometimes it can happen that you encounter problems after updating to a new version especially if you're testing new beta versions.
-
-In rare cases new versions interfere with previous saved settings (e.g. saved station list).
-
-If you have trouble updating or the device list does not update correctly after an update please try removing the stored files in the plugins storage path.
-You'll find the necessary steps described [here](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Basic-Troubleshooting#reset--clear).
-
-### Unexpected UI error after upgrade
-Can you try using Incognito mode with your browser ? Does it solve the issue ? 
-
-### Unexpected HomeKit behaviour
-
-We like to add new functionality to the plugin. However HomeKit sometimes has a hard time dealing with Accessories that update their features after they were already added to HomeKit. So whenever you change such settings on a device, you have to expect some funny behaviour with it in HomeKit. It might be a good idea to try and remove this particular device from HomeKit and add it again. In most cases it can even be necessary to remove the whole bridge. Therefore we recommened using a child bridge for the plugin and unbridge individual devices where possible. See [Bridged and Unbridged Mode](./Bridged-and-Unbridged-Mode-and-Problems).
-
-The common process to solve these issues is:
-
-- Remove the device from HomeKit (Sometimes removing the entire Bridge is necessary)
-- Remove the device from the Homebridge Cache (see [here](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Bridged-and-Unbridged-Mode-and-Problems#whats-the-solution))
-- Add the Device (Bridge) again.
-
-
-### `ERROR   Not connected can't continue!` and CAPTCHA or 2FA Required
-
-If you encounter an error message like the one below, you are likely facing a CAPTCHA or 2FA (Two-Factor Authentication) security check from Eufy.
-
-- CAPTCHA Required
 ```
 Important Notice: CAPTCHA Required
-Your account seems to have triggered a security measure that requires CAPTCHA verification for the next 24 hours...
+Your account seems to have triggered a security measure...
 ```
-  
-- 2FA Requested
+
 ```
 Attention: Two-Factor Authentication (2FA) Requested
-It appears that your account is currently under a temporary 24-hour flag for security reasons...
+It appears that your account is currently under a temporary 24-hour flag...
 ```
 
-#### Troubleshooting Steps:
+**Fix:**
 
-- **Disable the Eufy Security plugin**
-- **Reboot Homebridge**
-- **Navigate to Eufy Security Plugin settings and click the refresh button**
-  - You should be prompted for Captcha and 2FA
-- **Devices should reappear**
-- **Click save**
-- **Enable the plugin again**
-- **Reboot Homebridge**
+1. Disable the Eufy Security plugin
+2. Restart Homebridge
+3. Go to the plugin settings and click the refresh button
+4. Complete the CAPTCHA and/or 2FA prompt
+5. Devices should reappear — click Save
+6. Re-enable the plugin
+7. Restart Homebridge
 
-For additional information on CAPTCHA and 2FA, refer to the dedicated GitHub wiki: 
-- [Create a dedicated admin account for Homebridge-Eufy-Security-Plugin](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Create-a-dedicated-admin-account-for-Homebridge-Eufy-Security-Plugin)
+**Prevention:** Use a [dedicated admin account](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Installation-and-Configuration#2-create-a-dedicated-admin-account) to avoid conflicts with the Eufy app.
 
 ### No station with serial number
-If you get this kind of issue:
 
 ```
-This plugin threw an error from the characteristic 'On': Unhandled error thrown inside write handler for characteristic: No station with serial number: TXXXXXXXXXX!. See https://git.io/JtMGR for more info.
-````
+No station with serial number: TXXXXXXXXXX!
+```
 
-It's because you're using a guest account with guest right. This will be fixed by giving admin rights through the Eufy App.
+This error means you're using a **guest account** instead of an admin account. Fix by granting admin rights through the Eufy app. See [dedicated admin account setup](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Installation-and-Configuration#2-create-a-dedicated-admin-account).
 
-### Devices get no updates (Motion Events, Sensors do not show their correct status, ...)
+---
 
-In order to get the push notifications through the eufy cloud, you'll have to enable the push notifications for the device in the eufy app.
+## Streaming Issues
 
-For motion events this would for example look like this:<br>
-Most of the time motion detection is not triggered because the security mode `home/away/night/custom` is configured incorrectly. You will need to enable `push notification` likes below : 
+> For streaming feature documentation (presets, advanced config), see [Streaming](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Streaming-Settings).
 
-<img src="./img/enable-push.jpeg" width="400" alt="Security Mode Settings"><br><br>
+### Streaming Troubleshooting Checklist
+
+Try these steps one at a time. Restart Homebridge after each change and test streaming.
+
+1. [Enable debug logging](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Basic-Troubleshooting#step-2-enable-debug-logging) and check for error messages
+2. If FFmpeg crashes, also enable `ffmpeg debug` in the device's Advanced Video Config
+3. If your camera connects through a **Homebase**: restart it (unplug and reconnect). A red LED indicates a network issue.
+4. Ensure no other camera on the same Homebase is streaming simultaneously (including snapshot requests)
+5. Check stream quality settings in the **Eufy app** — try lowering codec and quality temporarily
+6. Disable features that add FFmpeg load:
+   - Disable Talkback
+   - Disable Audio
+   - Disable HomeKit Secure Video
+   - Set snapshot handling to 'Cloud Snapshots'
+7. Try **RTSP** vs **Local Livestream** (if your device supports both)
+8. Try different presets: `No preset`, `Copy`, and `Performance`
+9. Try running Homebridge on more powerful hardware
+
+If one step fixes it, re-enable features one by one to isolate the cause.
+
+### Livestreams abort after ~30 seconds
+
+The `CameraMaxLivestreamDuration` setting in Plugin Settings controls how long a livestream stays alive. Increase this value. See [Configuration](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Installation-and-Configuration#optional-settings).
+
+### "Local livestream didn't start in time"
+
+This means the P2P stream handshake failed. Common causes and fixes:
+
+- **Eufy app settings**: Set codec and quality to low, then test. Less data = easier to process.
+- **Slow hardware**: Use the 'Performance' preset to reduce encoding workload.
+- **Homebase issues**: Restart your Homebase. A red LED usually indicates a network problem.
+- **IP blocked by Eufy**: In rare cases, restarting the plugin too many times can trigger a server-side block. Reset your internet connection to get a new public IP, or try a different Eufy account.
+
+### Streams take a long time to start
+
+Causes range from slow hardware to snapshot handling stalling the request queue. Homebridge processes requests sequentially, so:
+
+- A slow snapshot request blocks subsequent stream requests
+- Set snapshot handling to **'Cloud Snapshots'** for the fastest response
+- Try [unbridging](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Bridged-and-Unbridged-Mode-and-Problems) the device to decouple it from other accessories
+
+### Streams work on one device but not another
+
+HomeKit controllers (iPhone, Apple TV, HomePod) each request different stream parameters. If the stream doesn't match what the controller expects, it may cancel it. Try adjusting the [Advanced Video Config](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Streaming-Settings#advanced-video-config-settings-explained).
+
+### Talkback aborts after 20-30 seconds
+
+Usually caused by a **firewall** blocking the FFmpeg talkback process. Add a firewall rule to allow the FFmpeg executable. Windows may not show a popup when blocking network activity.
+
+The FFmpeg path can be found in debug logs:
+```
+DEBUG: [Doorbell] [Video Process] Stream command: /usr/local/lib/node_modules/.../ffmpeg [...]
+```
+
+### FFmpeg not found
+
+The plugin ships FFmpeg via `ffmpeg-for-homebridge`. If it isn't detected, install it globally:
+
+```bash
+sudo npm install -g ffmpeg-for-homebridge
+```
+
+### Hyper-V networking issue
+
+Hyper-V virtual network drivers can cause P2P streams to fail. See:
+- [eufy-security-client #185](https://github.com/bropat/eufy-security-client/issues/185)
+- [Workaround](https://github.com/bropat/eufy-security-client/issues/185#issuecomment-1229812627)
+
+### Apple Watch streaming only works on WiFi
+
+This is a known Apple HomeKit bug that also affects native HomeKit cameras. Streaming fails when the watch is connected through a paired iPhone instead of its own WiFi or cellular connection.
+
+---
+
+## HomeKit Issues
+
+### Unexpected behaviour after changing settings
+
+HomeKit sometimes has trouble with accessories that update their capabilities after being added. When changing device settings (like enabling camera mode), you may need to:
+
+1. Remove the device from HomeKit
+2. Remove it from the Homebridge cache (see below)
+3. Re-add the device
+
+We recommend using a child bridge and unbridging individual devices where possible. See [Bridged and Unbridged Mode](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Bridged-and-Unbridged-Mode-and-Problems).
+
+### Unable to add device after switching bridged/unbridged mode
+
+When a device was previously bridged and you switch to unbridged mode, HomeKit may fail to find it. Fix:
+
+1. Open Homebridge UI → three-dot menu → **Homebridge Settings**
+2. Scroll to **Reset** → click **Unpair Bridges / Cameras / TVs / External Accessories**
+3. Find the problematic device and remove it
+4. Add the device again in HomeKit
+
+For more details, see [Bridged and Unbridged Mode](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Bridged-and-Unbridged-Mode-and-Problems).
+
+---
+
+## Device Updates and Events
+
+### Devices get no updates (motion events, sensor status)
+
+You must enable **push notifications** for each device in the Eufy app. The plugin relies on push notifications through the Eufy cloud to receive real-time events.
+
+For motion detection, ensure the security mode (`Home/Away/Night/Custom`) is configured to send push notifications:
+
+<img src="./img/enable-push.jpeg" width="400" alt="Enable Push Notifications">
+
+### Snapshot image is old
+
+Battery cameras limit polling to preserve battery life. You may not always get the latest snapshot. The plugin has configuration settings to control snapshot behaviour — see device settings in the Homebridge UI.
+
+---
+
+## Update Issues
+
+### Problems after updating
+
+If the plugin misbehaves after an update (especially beta versions), cached data from previous versions may be interfering. Clear the plugin storage:
+
+See [Reset / Clear](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Basic-Troubleshooting#reset--clear)
+
+### Unexpected UI error after upgrade
+
+Try opening the Homebridge UI in an **incognito/private browser window**. If this fixes it, clear your browser cache.
+
+---
+
+## Node.js Compatibility
+
+Certain Node.js versions break livestream/P2P streaming due to a removed cryptographic protocol. See the dedicated [Node.js Compatibility](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Node.js-Compatibility-with-Eufy-Security-Plugin) page for the full compatibility matrix and solutions.
+
+**Quick fix:** Use Node.js **20.11.0** (stable) or **>= 24.5.0** (latest features).
+
+---
+
+## Platform-Specific
 
 ### HOOBS
 
-We don't support HOOBS atm, but some people manage to make it work on the 4.0.100. HOOBS UI doesn't support the new Wizard Onboarding process, you can't use Eufy Security Account with 2FA enabled.
+HOOBS is **not officially supported**. Some users have made it work with manual JSON configuration. The HOOBS UI does not support the plugin's wizard onboarding or 2FA.
 
-```
+If you must use HOOBS, configure manually:
+
+```json
 {
     "platforms": [
         {
             "platform": "EufySecurity",
-            "username": "******@*******.****",
-            "password": "*******************",
-            "country": "US",
-            "enableDetailedLogging": false,
-            "pollingIntervalMinutes": 10,
-            "ignoreStations": "[]",
-            "ignoreDevices": "[]"
+            "username": "your-email@example.com",
+            "password": "your-password",
+            "country": "US"
         }
     ]
 }
 ```
 
-See [Installation and Configuration](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Installation-and-Configuration#5-manual-configuration) for more details.
+See [Manual Configuration](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Installation-and-Configuration#7-manual-configuration) for details.
 
-### SnapShot image is old
+---
 
-We work mainly with battery cameras. Eufy Security likely limits polling to preserve battery life. That could explain why you don't always have the latest snapshot or a refreshed one every 10 seconds. 
+## Still Need Help?
 
-The newest versions of the plugin have configuration settings that let you choose the snapshot behaviour in more detail.
+If your issue isn't listed here:
 
-### LiveStream
-
-Since naturally the most issues arise with streaming we have a dedicated article regarding [Streaming Issues](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Streaming-Settings#basic-troubleshooting). Check it out!
-
-### Unable to add camera/device to HomeKit - Changing from bridged to unbridged mode
-
-In some cases it is possible that a device cannot be added through HomeKit. See [Bridged and Unbridged Mode and problems](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Bridged-and-Unbridged-Mode-and-Problems) for the cause and a solution to this problem.
-
-### HomeKit Secure Video
-
-HomeKit Secure Video (HKSV) has specific requirements to work properly. The most important are:
-
-- Hardware has to be powerful enough to encode the video stream and the recording at the same time
-- The stream has to meet the requested parameters of the HomeKit Controller. If this is not the case, the controller may ignore the recorded stream.
-- Battery-powered devices may experience significant battery drain with HKSV enabled.
-
-We have a dedicated wiki article to cover this feature more in depth: [HomeKit Secure Video](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/HomeKit-Secure-Video)
+1. Follow the [Troubleshooting steps](https://github.com/homebridge-plugins/homebridge-eufy-security/wiki/Basic-Troubleshooting) to collect diagnostics
+2. Search [existing issues](https://github.com/homebridge-plugins/homebridge-eufy-security/issues)
+3. File a [new issue](https://github.com/homebridge-plugins/homebridge-eufy-security/issues/new/choose) with your diagnostics archive
+4. Join us on [Discord](https://discord.gg/hZqqTfjzet)
