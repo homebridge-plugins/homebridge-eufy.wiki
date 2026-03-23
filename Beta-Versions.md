@@ -15,11 +15,11 @@ Beta versions contain new features and fixes being tested before stable release.
 2. Click 🔧 on the `homebridge-eufy-security` widget
 3. Use **Install Previous Version** to select a beta version
 
-<img width="709" alt="Settings menu" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/7303344f-891c-4b5f-9fb3-57c17ec4b4c9">
+<img width="709" alt="Settings menu" src="./img/settings-menu.png">
 
 The latest beta is usually at the top of the version list.
 
-<img width="655" alt="Version selector" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/4f8e9242-b0b5-4c94-b048-9157136e4581">
+<img width="655" alt="Version selector" src="./img/version-selector.png">
 
 ## Install via Docker
 
