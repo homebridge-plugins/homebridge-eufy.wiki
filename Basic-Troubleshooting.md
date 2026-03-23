@@ -20,12 +20,12 @@ Also verify your Node.js version is compatible. See [Node.js Compatibility](http
 Debug logging tells the plugin to write detailed information about its processes into the Homebridge log. This is essential for diagnosing any issue.
 
 1. Go to Plugin Settings → `Having a bug?`
-<img width="746" alt="Diagnostics Menu" src="https://github.com/user-attachments/assets/9c418f53-90dc-47da-b07a-07bc77a8db57" />
+<img width="746" alt="Diagnostics Menu" src="./img/diagnostics-menu.png" />
 
 2. Read the notice carefully and click `Proceed`
 
 3. Enable **DEBUG MODE**
-<img width="746" alt="Enable Debug Mode" src="https://github.com/user-attachments/assets/2b8267c9-bd5c-4c8f-844d-51092be30602">
+<img width="746" alt="Enable Debug Mode" src="./img/enable-debug-mode.png">
 
 
 4. **Restart Homebridge**
@@ -45,7 +45,7 @@ After reproducing your issue with debug mode enabled:
 1. Go to Plugin Settings → `Having a bug?`
 
 2. Click **Collect Logs** to download the diagnostics archive
-<img width="746" alt="Collect Logs" src="https://github.com/user-attachments/assets/ae65a32d-1a24-412c-92a3-91e792c4d514">
+<img width="746" alt="Collect Logs" src="./img/collect-logs.png">
 
 
 The diagnostics archive (`.tar.gz.enc`) is **encrypted** with RSA-4096 + AES-256-GCM. Only the plugin maintainers can decrypt it. It is safe to attach publicly to GitHub issues.
@@ -80,7 +80,7 @@ If your issue isn't covered in [Common Issues](https://github.com/homebridge-plu
 
 ## Clean 
 Delete rotated logs, cached snapshots, and diagnostic archives to free disk space. Current log files, persistent data, and accessories are preserved.
-<img width="746" alt="Clean Storage" src="https://github.com/user-attachments/assets/8077042e-72ef-4553-a2a6-ea3fd7c43b77" />
+<img width="746" alt="Clean Storage" src="./img/clean-storage.png" />
 
 
 ## Reset / Clear
@@ -88,7 +88,7 @@ Delete rotated logs, cached snapshots, and diagnostic archives to free disk spac
 If you need to remove stored data (login tokens, device cache, etc.), use the reset button in Plugin Settings:
 Delete all persistent data, stored accessories, and logs. You will need to log in again.
 
-<img width="746" alt="Reset" src="https://github.com/user-attachments/assets/ec7efbe9-19c5-4ae4-86f2-c6240d844992">
+<img width="746" alt="Reset" src="./img/reset.png">
 
 This is useful when:
 - Login tokens have expired or become invalid
