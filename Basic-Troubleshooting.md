@@ -25,7 +25,8 @@ Debug logging tells the plugin to write detailed information about its processes
 2. Read the notice carefully and click `Proceed`
 
 3. Enable **DEBUG MODE**
-<img width="727" alt="Enable Debug Mode" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/80b484af-b051-4913-ad27-9aa25cd7af55">
+<img width="746" alt="Enable Debug Mode" src="https://github.com/user-attachments/assets/2b8267c9-bd5c-4c8f-844d-51092be30602">
+
 
 4. **Restart Homebridge**
 
@@ -44,7 +45,8 @@ After reproducing your issue with debug mode enabled:
 1. Go to Plugin Settings → `Having a bug?`
 
 2. Click **Collect Logs** to download the diagnostics archive
-<img width="727" alt="Collect Logs" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/dd7a5932-4d0c-42df-9388-148671e69829">
+<img width="746" alt="Collect Logs" src="https://github.com/user-attachments/assets/ae65a32d-1a24-412c-92a3-91e792c4d514">
+
 
 The diagnostics archive (`.tar.gz.enc`) is **encrypted** with RSA-4096 + AES-256-GCM. Only the plugin maintainers can decrypt it. It is safe to attach publicly to GitHub issues.
 
@@ -76,11 +78,17 @@ If your issue isn't covered in [Common Issues](https://github.com/homebridge-plu
 
 ---
 
+## Clean 
+Delete rotated logs, cached snapshots, and diagnostic archives to free disk space. Current log files, persistent data, and accessories are preserved.
+<img width="746" alt="Clean Storage" src="https://github.com/user-attachments/assets/8077042e-72ef-4553-a2a6-ea3fd7c43b77" />
+
+
 ## Reset / Clear
 
 If you need to remove stored data (login tokens, device cache, etc.), use the reset button in Plugin Settings:
+Delete all persistent data, stored accessories, and logs. You will need to log in again.
 
-<img width="729" alt="Reset" src="https://github.com/homebridge-plugins/homebridge-eufy-security/assets/3996456/9e48eed6-e05f-46e3-b397-bf1aaf69ed2c">
+<img width="746" alt="Reset" src="https://github.com/user-attachments/assets/ec7efbe9-19c5-4ae4-86f2-c6240d844992">
 
 This is useful when:
 - Login tokens have expired or become invalid
