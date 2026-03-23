@@ -13,13 +13,14 @@ Beta versions contain new features and fixes being tested before stable release.
 
 1. Go to the Plugins page
 2. Click 🔧 on the `homebridge-eufy-security` widget
-3. Use **Install Previous Version** to select a beta version
+3. Use **Manage Version** to select a beta version
 
-<img width="709" alt="Settings menu" src="./img/settings-menu.png">
+<img width="709" alt="Plugin Settings menu" src="https://github.com/user-attachments/assets/14abc90a-6683-4a29-8033-c624dde96881">
 
-The latest beta is usually at the top of the version list.
 
-<img width="655" alt="Version selector" src="./img/version-selector.png">
+The latest beta is usually at the top of the version list. You can even force the use of the beta branch in the menu.
+
+<img width="655" alt="Version selector" src="https://github.com/user-attachments/assets/d71460aa-2c8f-4063-b8b8-2cbf31bed815">
 
 ## Install via Docker
 
@@ -51,21 +52,6 @@ sudo npm install @homebridge-plugins/homebridge-eufy-security@latest -g
 ## Feedback
 
 If you experience issues with a beta version, [create an issue on GitHub](https://github.com/homebridge-plugins/homebridge-eufy-security/issues/new/choose) and mention which beta version you're using.
-
----
-
-## Current Beta Features
-
-### Experimental Mode
-
-Experimental Mode can be enabled via Plugin Settings. This changes device behaviour in ways that are not officially supported by Eufy.
-
-<img src="./img/experimental-mode.png" width="650">
-
-**Use at your own risk.** We are not responsible for unwanted behaviour or damages.
-
-Current experimental features:
-- Enable RTSP streaming on devices that don't natively support it
 
 ---
 
