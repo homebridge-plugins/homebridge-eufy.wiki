@@ -8,7 +8,7 @@ If you have already uninstalled the plugin and found remaining accessories in yo
 
 **Homebridge UI**
 
-<img width="703" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/407c35bf-7e32-4925-80a1-dbbb83866f4b">
+<img width="703" alt="image" src="https://github.com/user-attachments/assets/5a4a7a63-a70a-43b5-b38a-c4159c89c17f">
 
 or by editing your configuration file directly.
 
@@ -22,4 +22,4 @@ Use the 'Uninstall' option in the Homebridge UI to remove the plugin. This setti
 
 **Homebridge UI**
 
-<img width="702" alt="image" src="https://github.com/homebridge-eufy-security/plugin/assets/3996456/296f8c74-2d65-404b-b924-16c692457d11">
+<img width="703" alt="image" src="https://github.com/user-attachments/assets/5a4a7a63-a70a-43b5-b38a-c4159c89c17f">
