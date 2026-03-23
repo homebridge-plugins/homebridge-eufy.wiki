@@ -15,16 +15,16 @@ Beta versions contain new features and fixes being tested before stable release.
 2. Click 🔧 on the `homebridge-eufy-security` widget
 3. Use **Manage Version** to select a beta version
 
-<img width="746" alt="Plugin Settings menu" src="https://github.com/user-attachments/assets/14abc90a-6683-4a29-8033-c624dde96881">
+<img width="746" alt="Plugin Settings menu" src="./img/plugin-settings-menu.png">
 
 
 The latest beta is usually at the top of the version list. 
 
-<img width="746" alt="Version selector" src="https://github.com/user-attachments/assets/c0bcff00-d62c-4dc8-b8a6-0082c3b8b8e2" />
+<img width="746" alt="Version selector" src="./img/version-selector.png" />
 
 You can even force the use of the beta branch in the menu.
 
-<img width="746" alt="Update Preferences" src="https://github.com/user-attachments/assets/c3bede75-b7a0-4da0-b46c-8abee2d416bb" />
+<img width="746" alt="Update Preferences" src="./img/update-preferences.png" />
 
 ## Install via Docker
 
@@ -59,7 +59,8 @@ If you experience issues with a beta version, [create an issue on GitHub](https:
 
 ---
 
-## Building from Source
+<details>
+<summary><strong>Building from Source</strong> (for contributors)</summary>
 
 For contributors who want to test with the development branch of `eufy-security-client`:
 
@@ -98,3 +99,5 @@ npm add eufy-security-client/
 npm install
 npm run build
 ```
+
+</details>
